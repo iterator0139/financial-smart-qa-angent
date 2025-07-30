@@ -25,8 +25,8 @@ database:
     host: 'localhost'
     port: 3306
     user: 'root'
-    password: 'password'
-    database: 'financial_db'
+    password: ''
+    database: 'financial_data'
     charset: 'utf8mb4'
     pool_size: 10
     max_overflow: 20
@@ -43,6 +43,22 @@ milvus:
     metric_type: 'COSINE'  # 距离度量方式
     index_type: 'IVF_FLAT'  # 索引类型
     nlist: 128  # 聚类数量
+
+# Elasticsearch配置
+elasticsearch:
+  host: 'localhost'  # ES服务器地址
+  port: 9200         # ES端口
+  username: 'elastic' # ES用户名
+  password: 'password' # ES密码
+  use_ssl: false     # 是否使用SSL
+  verify_certs: false # 是否验证证书
+  timeout: 30        # 超时时间
+  max_retries: 3     # 最大重试次数
+  retry_on_timeout: true # 超时重试
+  index_name: 'financial_documents' # 索引名称
+  settings:
+    number_of_shards: 1    # 分片数
+    number_of_replicas: 0  # 副本数
 
 api:
   openai:

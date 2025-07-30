@@ -16,6 +16,10 @@ from langgraph.graph.message import add_messages
 from langgraph.prebuilt import ToolNode
 from langchain_core.callbacks import BaseCallbackHandler
 import re
+from dotenv import load_dotenv
+
+# 加载环境变量
+load_dotenv()
 
 # Add project root to path first
 project_root = Path(__file__).resolve().parent.parent.parent
@@ -162,10 +166,9 @@ class CustomReActAgent:
     """
     自定义ReAct Agent实现
     
-    基于LangGraph构建，支持：
-    - 完全可控的推理流程
-    - 工具调用
-    - 流式输出
+    基于流式输出和工具调用中断模式，支持：
+    - 流式推理过程
+    - 工具调用中断和回填
     - 状态管理
     - 错误处理
     - 详细的执行日志
@@ -216,183 +219,7 @@ class CustomReActAgent:
         # 创建工具映射
         self.tool_map = {tool.name: tool for tool in self.tools}
         
-        # 创建自定义ReAct图
-        self.app = self._create_custom_react_graph()
-        
         self.log.info(f"Custom ReAct Agent initialized with model: {model_name}, max_steps: {max_steps}")
-    
-    def _create_custom_react_graph(self):
-        """
-        创建自定义ReAct执行图
-        
-        Returns:
-            LangGraph StateGraph实例
-        """
-        # 创建状态图
-        workflow = StateGraph(AgentState)
-        
-        # 添加节点
-        workflow.add_node("agent", self._agent_node)
-        workflow.add_node("tools", self._tools_node)
-        
-        # 设置入口和出口
-        workflow.set_entry_point("agent")
-        
-        # 添加条件边
-        workflow.add_conditional_edges(
-            "agent",
-            self._should_continue,
-            {
-                "tools": "tools",
-                "end": END
-            }
-        )
-        
-        workflow.add_edge("tools", "agent")
-        
-        # 编译图
-        return workflow.compile()
-    
-    def _agent_node(self, state: AgentState) -> AgentState:
-        """
-        Agent推理节点
-        
-        Args:
-            state: 当前状态
-            
-        Returns:
-            更新后的状态
-        """
-        try:
-            # 增加步骤计数
-            state["current_step"] += 1
-            self.log.info(f"[AGENT_NODE] 步骤 {state['current_step']} - 开始推理")
-            
-            # 构建完整的prompt
-            full_prompt = self._build_prompt(state)
-            
-            # 调用LLM
-            response = self.llm.invoke(full_prompt)
-            
-            # 解析响应
-            parsed_response = self._parse_agent_response(response)
-            
-            # 更新状态
-            state["scratchpad"] += f"\n{parsed_response['thought']}\n{parsed_response['action']}"
-            
-            if parsed_response["action_type"] == "finish":
-                state["final_answer"] = parsed_response["action_input"]
-                state["is_finished"] = True
-                self.log.info(f"[AGENT_NODE] 推理完成，最终答案: {state['final_answer']}")
-            else:
-                # 准备工具调用
-                state["next_tool"] = {
-                    "name": parsed_response["action_input"],
-                    "input": parsed_response.get("tool_input", "")
-                }
-                self.log.info(f"[AGENT_NODE] 准备调用工具: {parsed_response['action_input']}")
-            
-            return state
-            
-        except Exception as e:
-            self.log.error(f"[AGENT_NODE] 推理失败: {e}")
-            state["error"] = str(e)
-            state["is_finished"] = True
-            return state
-    
-    def _tools_node(self, state: AgentState) -> AgentState:
-        """
-        工具执行节点
-        
-        Args:
-            state: 当前状态
-            
-        Returns:
-            更新后的状态
-        """
-        try:
-            tool_info = state.get("next_tool")
-            if not tool_info:
-                state["error"] = "No tool to execute"
-                state["is_finished"] = True
-                return state
-            
-            tool_name = tool_info["name"]
-            tool_input = tool_info["input"]
-            
-            self.log.info(f"[TOOLS_NODE] 执行工具: {tool_name}")
-            
-            # 查找工具
-            if tool_name not in self.tool_map:
-                error_msg = f"Tool '{tool_name}' not found"
-                self.log.error(f"[TOOLS_NODE] {error_msg}")
-                state["error"] = error_msg
-                state["is_finished"] = True
-                return state
-            
-            tool = self.tool_map[tool_name]
-            
-            # 执行工具
-            try:
-                tool_result = tool.func(tool_input)
-                self.log.info(f"[TOOLS_NODE] 工具执行成功: {tool_result}")
-                
-                # 添加工具结果到状态
-                state["tool_results"].append({
-                    "tool": tool_name,
-                    "input": tool_input,
-                    "output": tool_result,
-                    "step": state["current_step"]
-                })
-                
-                # 添加观察结果到scratchpad
-                state["scratchpad"] += f"\nObservation: {tool_result}"
-                
-            except Exception as e:
-                error_msg = f"Tool execution failed: {str(e)}"
-                self.log.error(f"[TOOLS_NODE] {error_msg}")
-                state["error"] = error_msg
-                state["is_finished"] = True
-                return state
-            
-            # 清理next_tool
-            if "next_tool" in state:
-                del state["next_tool"]
-            
-            return state
-            
-        except Exception as e:
-            self.log.error(f"[TOOLS_NODE] 工具节点执行失败: {e}")
-            state["error"] = str(e)
-            state["is_finished"] = True
-            return state
-    
-    def _should_continue(self, state: AgentState) -> str:
-        """
-        判断是否应该继续执行
-        
-        Args:
-            state: 当前状态
-            
-        Returns:
-            下一个节点名称
-        """
-        # 检查是否完成
-        if state.get("is_finished", False):
-            return "end"
-        
-        # 检查步骤数限制
-        if state["current_step"] >= state["max_steps"]:
-            state["error"] = f"Maximum steps ({state['max_steps']}) reached"
-            state["is_finished"] = True
-            return "end"
-        
-        # 检查是否有工具需要执行
-        if "next_tool" in state:
-            return "tools"
-        
-        # 继续推理
-        return "end"
     
     def _build_prompt(self, state: AgentState) -> str:
         """
@@ -428,59 +255,133 @@ class CustomReActAgent:
         
         return prompt
     
-    def _parse_agent_response(self, response: str) -> Dict[str, Any]:
+    def _parse_streaming_response(self, response_stream) -> Dict[str, Any]:
         """
-        解析Agent响应
+        解析流式响应，检测Action并中断
         
         Args:
-            response: LLM响应
+            response_stream: 流式响应生成器
             
         Returns:
-            解析后的响应字典
+            解析结果字典
         """
+        full_response = ""
+        current_thought = ""
+        current_action = ""
+        action_detected = False
+        
         try:
-            # 提取Thought
-            thought_match = re.search(r'Thought\s*\d*:\s*(.*?)(?=\nAction|\n$)', response, re.DOTALL)
-            thought = thought_match.group(1).strip() if thought_match else ""
-            
-            # 提取Action
-            action_match = re.search(r'Action\s*\d*:\s*(.*?)(?=\n|$)', response, re.DOTALL)
-            action = action_match.group(1).strip() if action_match else ""
-            
-            # 解析Action
-            if action.lower().startswith("finish"):
-                # 提取最终答案
-                answer_match = re.search(r'finish\[(.*?)\]', action, re.IGNORECASE)
-                answer = answer_match.group(1) if answer_match else action
+            for chunk in response_stream:
+                # 处理ChatGenerationChunk对象
+                if hasattr(chunk, 'message') and hasattr(chunk.message, 'content'):
+                    content = chunk.message.content
+                elif hasattr(chunk, 'content'):
+                    content = chunk.content
+                elif hasattr(chunk, 'text'):
+                    content = chunk.text
+                elif isinstance(chunk, str):
+                    content = chunk
+                else:
+                    # 尝试获取chunk的内容
+                    try:
+                        # 如果是ChatGeneration对象，尝试获取其message的content
+                        if hasattr(chunk, 'message'):
+                            content = chunk.message.content if hasattr(chunk.message, 'content') else str(chunk)
+                        else:
+                            content = str(chunk)
+                    except:
+                        content = ""
                 
-                return {
-                    "thought": thought,
-                    "action": action,
-                    "action_type": "finish",
-                    "action_input": answer
-                }
+                full_response += content
+                
+                # 检测Thought
+                thought_match = re.search(r'Thought\s*\d*:\s*(.*?)(?=\nAction|\n$)', full_response, re.DOTALL)
+                if thought_match:
+                    current_thought = thought_match.group(1).strip()
+                
+                # 检测Action
+                action_match = re.search(r'Action\s*\d*:\s*(.*?)(?=\n|$)', full_response, re.DOTALL)
+                if action_match:
+                    current_action = action_match.group(1).strip()
+                    action_detected = True
+                    # 检测到Action后中断
+                    break
+            
+            # 解析Action类型
+            if action_detected:
+                if current_action.lower().startswith("finish"):
+                    # 提取最终答案
+                    answer_match = re.search(r'finish\[(.*?)\]', current_action, re.IGNORECASE)
+                    answer = answer_match.group(1) if answer_match else current_action
+                    
+                    return {
+                        "thought": current_thought,
+                        "action": current_action,
+                        "action_type": "finish",
+                        "action_input": answer,
+                        "full_response": full_response
+                    }
+                else:
+                    # 工具调用
+                    tool_name = current_action.strip()
+                    return {
+                        "thought": current_thought,
+                        "action": current_action,
+                        "action_type": "tool",
+                        "action_input": tool_name,
+                        "full_response": full_response
+                    }
             else:
-                # 工具调用
-                tool_name = action.strip()
+                # 没有检测到Action，继续生成
                 return {
-                    "thought": thought,
-                    "action": action,
-                    "action_type": "tool",
-                    "action_input": tool_name
+                    "thought": current_thought,
+                    "action": "",
+                    "action_type": "continue",
+                    "action_input": "",
+                    "full_response": full_response
                 }
                 
         except Exception as e:
-            self.log.error(f"Failed to parse agent response: {e}")
+            self.log.error(f"Failed to parse streaming response: {e}")
             return {
                 "thought": "",
                 "action": "",
                 "action_type": "error",
-                "action_input": str(e)
+                "action_input": str(e),
+                "full_response": full_response
             }
+    
+    def _execute_tool(self, tool_name: str, tool_input: str) -> str:
+        """
+        执行工具
+        
+        Args:
+            tool_name: 工具名称
+            tool_input: 工具输入
+            
+        Returns:
+            工具执行结果
+        """
+        try:
+            if tool_name not in self.tool_map:
+                return f"Error: Tool '{tool_name}' not found"
+            
+            tool = self.tool_map[tool_name]
+            result = tool.func(tool_input)
+            
+            self.log.info(f"[TOOL_EXECUTION] 工具 {tool_name} 执行成功: {result}")
+            return str(result)
+            
+        except Exception as e:
+            error_msg = f"Tool execution failed: {str(e)}"
+            self.log.error(f"[TOOL_EXECUTION] {error_msg}")
+            return error_msg
+    
+
     
     def invoke(self, input_text: str) -> Dict[str, Any]:
         """
-        执行agent推理
+        执行agent推理（流式模式）
         
         Args:
             input_text: 输入文本
@@ -492,7 +393,7 @@ class CustomReActAgent:
             self.log.info(f"[AGENT_INPUT] 输入: {input_text}")
             
             # 初始化状态
-            initial_state = {
+            state = {
                 "messages": [{"role": "user", "content": input_text}],
                 "current_step": 0,
                 "max_steps": self.max_steps,
@@ -503,21 +404,73 @@ class CustomReActAgent:
                 "is_finished": False
             }
             
-            # 准备回调
-            callbacks = [self.callback_handler]
+            # 主推理循环
+            while not state["is_finished"] and state["current_step"] < state["max_steps"]:
+                state["current_step"] += 1
+                self.log.info(f"[AGENT_STEP] 步骤 {state['current_step']} - 开始推理")
+                
+                # 构建prompt
+                full_prompt = self._build_prompt(state)
+                
+                # 流式调用LLM
+                response_stream = self.llm.stream(full_prompt)
+                
+                # 解析流式响应，检测Action
+                parsed_response = self._parse_streaming_response(response_stream)
+                
+                self.log.info(f"[AGENT_STEP] 解析结果: {parsed_response}")
+                
+                # 更新scratchpad
+                state["scratchpad"] += f"\n{parsed_response['thought']}\n{parsed_response['action']}"
+                
+                if parsed_response["action_type"] == "finish":
+                    # 完成推理
+                    state["final_answer"] = parsed_response["action_input"]
+                    state["is_finished"] = True
+                    self.log.info(f"[AGENT_STEP] 推理完成，最终答案: {state['final_answer']}")
+                    
+                elif parsed_response["action_type"] == "tool":
+                    # 执行工具
+                    tool_name = parsed_response["action_input"]
+                    tool_result = self._execute_tool(tool_name, "")
+                    
+                    # 记录工具结果
+                    state["tool_results"].append({
+                        "tool": tool_name,
+                        "input": "",
+                        "output": tool_result,
+                        "step": state["current_step"]
+                    })
+                    
+                    # 添加观察结果到scratchpad
+                    state["scratchpad"] += f"\nObservation: {tool_result}"
+                    
+                    self.log.info(f"[AGENT_STEP] 工具执行完成: {tool_name} -> {tool_result}")
+                    
+                elif parsed_response["action_type"] == "continue":
+                    # 继续生成，没有检测到Action
+                    self.log.info(f"[AGENT_STEP] 继续生成，未检测到Action")
+                    
+                elif parsed_response["action_type"] == "error":
+                    # 发生错误
+                    state["error"] = parsed_response["action_input"]
+                    state["is_finished"] = True
+                    self.log.error(f"[AGENT_STEP] 解析错误: {parsed_response['action_input']}")
             
-            # 执行图
-            result = self.app.invoke(initial_state, config={"callbacks": callbacks})
+            # 检查是否超时
+            if not state["is_finished"] and state["current_step"] >= state["max_steps"]:
+                state["error"] = f"Maximum steps ({state['max_steps']}) reached"
+                state["is_finished"] = True
             
             self.log.info(f"[AGENT_END] Agent推理完成")
             
             # 构建返回结果
             response = {
-                "final_answer": result.get("final_answer"),
-                "error": result.get("error"),
-                "scratchpad": result.get("scratchpad"),
-                "tool_results": result.get("tool_results", []),
-                "steps_taken": result.get("current_step", 0)
+                "final_answer": state.get("final_answer"),
+                "error": state.get("error"),
+                "scratchpad": state.get("scratchpad"),
+                "tool_results": state.get("tool_results", []),
+                "steps_taken": state.get("current_step", 0)
             }
             
             # 添加工具执行摘要
@@ -641,6 +594,7 @@ def create_default_custom_react_agent(
     custom_tools: Optional[List[Tool]] = None,
     custom_prompt: Optional[str] = None,
     max_steps: int = 10,
+    config: Optional[Dict[str, Any]] = None,
     **kwargs
 ) -> CustomReActAgent:
     """
@@ -651,6 +605,7 @@ def create_default_custom_react_agent(
         custom_tools: 自定义工具列表
         custom_prompt: 自定义prompt
         max_steps: 最大推理步骤数
+        config: 配置管理器
         **kwargs: 其他参数
         
     Returns:
@@ -663,6 +618,7 @@ def create_default_custom_react_agent(
         model_name=model_name,
         tools=agent_tools,
         prompt=custom_prompt,
+        config=config,
         max_steps=max_steps,
         **kwargs
     )

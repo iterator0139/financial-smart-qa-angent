@@ -364,9 +364,16 @@ class MySQLClient:
 
     def get_tables(self) -> List[str]:
         """获取所有表名"""
-        return self.execute_sql("SHOW TABLES")
+        result = self.execute_sql("SHOW TABLES")
+        # 提取表名（SHOW TABLES返回的字典键是动态的）
+        table_names = []
+        for row in result:
+            # 获取字典中的第一个值（表名）
+            table_name = list(row.values())[0]
+            table_names.append(table_name)
+        return table_names
     
     def get_table_info(self, table_name: str) -> List[Dict[str, Any]]:
         """获取表结构信息"""
-        return self.execute_sql(f"SHOW CREATE TABLE {table_name}")
+        return self.execute_sql(f"SHOW CREATE TABLE `{table_name}`")
     
