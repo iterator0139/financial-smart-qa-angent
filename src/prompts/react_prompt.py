@@ -9,6 +9,7 @@ Question: 请帮我计算，在20210105，中信行业分类划分的一级行�
 
 Thought 1 我需要查看已有信息，结合任务描述，判断这是一个文档信息查询任务，还是数据库信息查询任务。
 Action 1 CheckDBInfo
+ActionInput 1 ""
 Observation 1 
 数据库基本信息
 基金基本信息 表结构:
@@ -134,6 +135,8 @@ DB中有A股票日行情表和港股股票日行情表，可以查询到股票�
 下一步我需要根据已有的DB表数据，将任务要求转换为SQL查询语句，并执行查询。
 
 Action 2 QueryToSQL
+ActionInput 2 "查询在20210105，中信行业分类划分的一级行业为综合金融行业中，涨跌幅最大股票的股票代码和涨跌幅。
+DB中有A股票日行情表和港股股票日行情表，可以查询到股票代码和涨跌幅。"
 Observation 2 
 SELECT "股票代码" ,   ROUND((("收盘价(元)" - "昨收盘(元)") / "昨收盘(元)" * 100),2) AS "涨跌幅" 
 FROM "A股票日行情表" 
@@ -144,6 +147,12 @@ LIMIT 1;
 
 Thought 3 我需要执行SQL查询语句，获取涨跌幅最大股票的股票代码和涨跌幅。
 Action 3 QueryDB
+ActionInput 3 "SELECT "股票代码" ,   ROUND((("收盘价(元)" - "昨收盘(元)") / "昨收盘(元)" * 100),2) AS "涨跌幅" 
+FROM "A股票日行情表" 
+WHERE "股票代码" IN (SELECT DISTINCT "股票代码"  from "A股公司行业划分表" WHERE 行业划分标准= "中信行业分类" AND 一级行业名称="综合金融") 
+AND  "交易日" = "20210105"
+ORDER BY "涨跌幅" DESC
+LIMIT 1;"
 Observation 3 
 {{
     "股票代码": "600120",
@@ -166,6 +175,7 @@ IMPORTANT: You MUST follow this format EXACTLY:
 10. Do NOT use brackets [] around tool names in Action
 11. Do NOT include SQL code in Action inputs, only describe what you want to do
 12. Use simple text for Action inputs, not complex queries
+13. ActionInput is the input for the tool, you need to define the input for the tool
 
 请你完成以下任务：
 Begin!

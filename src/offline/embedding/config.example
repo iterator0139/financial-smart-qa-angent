@@ -1,0 +1,25 @@
+# 离线Embedding模块配置示例
+# 复制此文件为 .env 并根据需要修改
+
+# 数据文件路径配置
+MANIFEST_PATH=/Users/hom/smart-qa-agent/bs_challenge_financial_14b_dataset/reconstructed/0b46f7a2d67b5b59ad67cafffa0e12a9f0837790/manifest.jsonl
+OUTPUT_DIR=/Users/hom/smart-qa-agent/src/offline/embedding/data
+CONFIG_DIR=.
+
+# 处理参数配置
+BATCH_SIZE=10
+MAX_CHUNKS=10
+LOG_LEVEL=INFO
+
+# 使用说明:
+# 1. 复制此文件为 .env: cp config.example .env
+# 2. 根据需要修改路径和参数
+# 3. 加载配置: source .env
+# 4. 使用make命令: make validate, make process-test 等
+
+# 示例自定义配置:
+# MANIFEST_PATH=/absolute/path/to/your/manifest.jsonl
+# OUTPUT_DIR=/custom/output/directory
+# BATCH_SIZE=20
+# MAX_CHUNKS=100
+# LOG_LEVEL=DEBUG 

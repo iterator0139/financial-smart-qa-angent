@@ -78,6 +78,7 @@ api:
     segment_model: "qwen-turbo"
     ner_model: "qwen-turbo"
     intent_model: "qwen-turbo"
+    query2sql_model: "qwen-plus"
     model_list:
       - qwen-turbo  # 快速模型
       - qwen-plus   # 高级模型
@@ -86,9 +87,11 @@ api:
     stream_enabled: true
     # 流式输出的模型列表(这些模型会使用流式API)
     streaming_models:
+      - qwen-turbo  # 添加qwen-turbo支持流式输出
       - qwq-32b
       - qwq-plus
       - qwq-plus-latest
+      - deepseek-r1
     retry:
       max_attempts: 3
       initial_delay: 1
@@ -99,4 +102,7 @@ api:
       top_p: 0.99
       max_tokens: 3000  # 减少最大token数
       top_k: 20  # 进一步限制词汇选择范围
-      repetition_penalty: 1.3  # 增加重复惩罚 
+      repetition_penalty: 1.3  # 增加重复惩罚
+
+aliyun_dashvector:
+  api_key: "sk-wkhO1F9KI0N4OziO4SdM4OwFt9paG17B0CAAD7DB511F08C39FA36908602DB" 

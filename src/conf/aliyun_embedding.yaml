@@ -1,0 +1,27 @@
+# 阿里云Embedding API配置
+api:
+  aliyun:
+    api_key: "${QWEN_API_KEY}"  # 请设置环境变量 QWEN_API_KEY
+    endpoint: "https://dashscope.aliyuncs.com/api/v1/services/embeddings/text-embedding-v1/text-embedding"
+    base_url: "https://dashscope.aliyuncs.com"
+    timeout: 30
+    model_name: "text-embedding-v1"  # 使用text-embedding-v1模型
+    retry:
+      max_attempts: 3
+      initial_delay: 1
+      max_delay: 10
+      factor: 2
+    rate_limit:
+      requests_per_minute: 60
+    default_params:
+      text_type: "query"  # 文本类型：query或document
+      embedding_size: 1536  # 向量维度，可选：64, 128, 256, 512, 768, 1024, 1536, 2048
+
+# Embedding处理配置
+embedding:
+  batch_size: 10  # 批处理大小，避免API限流
+  max_text_length: 2048  # 最大文本长度（字符数）
+  cache_dir: ".cache/aliyun_embeddings"  # 缓存目录
+  output_dir: "data/embeddings"  # 输出目录
+  vector_format: "numpy"  # 向量格式：numpy, pickle, json
+  metadata_fields: ["doc_id", "chunk_id", "page_no", "chunk_idx", "section_path", "sha1"]  # 保留的元数据字段 

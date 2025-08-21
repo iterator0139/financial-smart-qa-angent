@@ -48,27 +48,27 @@ tools = [
     ),
     Tool(
         name="QueryDB",
-        description="Query the DB",
+        description="Query the DB, input is a SQL query, return the result",
         func=query_db
     ),
     Tool(
         name="EmbeddingSearch",
-        description="Search the embedding index",
+        description="Search the embedding index, input is a vector, return the result",
         func=embedding_search
     ),
     Tool(
         name="QueryToSQL",
-        description="Query the DB to SQL",
+        description="Query the DB to SQL, input is a query string, return the SQL",
         func=query_to_sql
     ),
     Tool(
         name="SelectFile",
-        description="Select the file",
+        description="Select the file, input is a query string, return the file title",
         func=select_file
     ),
     Tool(
         name="CheckDBInfo",
-        description="Check the DB info",
+        description="Check the DB info, return the DB info",
         func=check_db_info
     ),
 ]
@@ -257,7 +257,7 @@ class CustomReActAgent:
     
     def _parse_streaming_response(self, response_stream) -> Dict[str, Any]:
         """
-        解析流式响应，检测Action并中断
+        解析流式响应，检测Action和ActionInput并中断
         
         Args:
             response_stream: 流式响应生成器
@@ -268,10 +268,15 @@ class CustomReActAgent:
         full_response = ""
         current_thought = ""
         current_action = ""
+        current_action_input = ""
         action_detected = False
+        action_input_detected = False
         
         try:
             for chunk in response_stream:
+                # 处理不同类型的chunk对象
+                content = ""
+                
                 # 处理ChatGenerationChunk对象
                 if hasattr(chunk, 'message') and hasattr(chunk.message, 'content'):
                     content = chunk.message.content
@@ -289,23 +294,38 @@ class CustomReActAgent:
                             content = chunk.message.content if hasattr(chunk.message, 'content') else str(chunk)
                         else:
                             content = str(chunk)
-                    except:
+                    except Exception as e:
+                        self.log.warning(f"无法解析chunk内容: {e}, chunk类型: {type(chunk)}")
                         content = ""
                 
-                full_response += content
+                if content:
+                    full_response += content
+                    
+                    # 检测Action
+                    action_matches = re.findall(r'Action\s*\d*:\s*([^\n\r]+)', full_response)
+                    if action_matches and not action_detected:
+                        # 获取最后一个Action
+                        current_action = action_matches[-1].strip()
+                        action_detected = True
+                        self.log.debug(f"检测到Action: {current_action}")
+                    
+                    # 检测ActionInput（在Action之后）
+                    if action_detected:
+                        action_input_matches = re.findall(r'ActionInput\s*\d*:\s*([^\n\r]+)', full_response)
+                        if action_input_matches:
+                            # 获取最后一个ActionInput
+                            current_action_input = action_input_matches[-1].strip()
+                            action_input_detected = True
+                            self.log.debug(f"检测到ActionInput: {current_action_input}")
+                            break
+                        else:
+                            # 如果检测到Action但没有ActionInput，继续等待
+                            continue
                 
                 # 检测Thought
                 thought_match = re.search(r'Thought\s*\d*:\s*(.*?)(?=\nAction|\n$)', full_response, re.DOTALL)
                 if thought_match:
                     current_thought = thought_match.group(1).strip()
-                
-                # 检测Action
-                action_match = re.search(r'Action\s*\d*:\s*(.*?)(?=\n|$)', full_response, re.DOTALL)
-                if action_match:
-                    current_action = action_match.group(1).strip()
-                    action_detected = True
-                    # 检测到Action后中断
-                    break
             
             # 解析Action类型
             if action_detected:
@@ -324,11 +344,14 @@ class CustomReActAgent:
                 else:
                     # 工具调用
                     tool_name = current_action.strip()
+                    # 使用ActionInput作为工具输入，如果没有则使用空字符串
+                    tool_input = current_action_input if action_input_detected else ""
+                    
                     return {
                         "thought": current_thought,
                         "action": current_action,
                         "action_type": "tool",
-                        "action_input": tool_name,
+                        "action_input": tool_input,
                         "full_response": full_response
                     }
             else:
@@ -431,13 +454,14 @@ class CustomReActAgent:
                     
                 elif parsed_response["action_type"] == "tool":
                     # 执行工具
-                    tool_name = parsed_response["action_input"]
-                    tool_result = self._execute_tool(tool_name, "")
+                    tool_name = parsed_response["action"].strip()  # 从action字段获取工具名称
+                    tool_input = parsed_response["action_input"]   # 从action_input字段获取工具输入
+                    tool_result = self._execute_tool(tool_name, tool_input)
                     
                     # 记录工具结果
                     state["tool_results"].append({
                         "tool": tool_name,
-                        "input": "",
+                        "input": tool_input,
                         "output": tool_result,
                         "step": state["current_step"]
                     })
@@ -445,7 +469,7 @@ class CustomReActAgent:
                     # 添加观察结果到scratchpad
                     state["scratchpad"] += f"\nObservation: {tool_result}"
                     
-                    self.log.info(f"[AGENT_STEP] 工具执行完成: {tool_name} -> {tool_result}")
+                    self.log.info(f"[AGENT_STEP] 工具执行完成: {tool_name}({tool_input}) -> {tool_result}")
                     
                 elif parsed_response["action_type"] == "continue":
                     # 继续生成，没有检测到Action
@@ -641,7 +665,7 @@ def main():
     # 创建自定义ReAct Agent
     logger.info("初始化自定义ReAct Agent...")
     agent = create_default_custom_react_agent(
-        model_name="qwen-turbo",
+        model_name="qwq-32b",
         config=config,
         max_steps=8
     )

@@ -12,6 +12,8 @@ dependencies:
   - pyyaml
   - watchdog
   - reportlab
+  - numpy
+  - pandas
   - pip:
     - modelscope
     - transformers
@@ -25,8 +27,23 @@ dependencies:
     - langchain-core
     - sentence-transformers
     - pymilvus
-    - numpy
     - pymysql
     - langchain-community
     - langchain-openai
     - openai
+    - pymupdf
+    - rapidfuzz
+    - camelot-py
+    - opencv-python
+    - pytesseract
+    - pillow
+    - tqdm
+    - colorama
+    - pytest
+    - pytest-cov
+    - pytest-mock
+    - dashvector
+# Note: On macOS you may need to install Tesseract binary via Homebrew:
+#   brew install tesseract tesseract-lang
+# And Chinese language pack:
+#   brew install tesseract-lang # or download chi_sim traineddata to tessdata

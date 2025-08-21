@@ -304,7 +304,7 @@ Final Answer: 最终答案
         
         # 添加停止序列
         if stop:
-            params["stop_sequences"] = stop
+            params["stop"] = stop
         
         # 如果有工具绑定，创建包含工具信息的prompt
         if self._tools:
@@ -418,6 +418,8 @@ Final Answer: 最终答案
             answer_content = ""
             # 完整思考过程
             reasoning_content = ""
+            # 标记是否已经打印过思考标记
+            reasoning_printed = False
             
             response = dashscope.Generation.call(
                 model=self.model_version,
@@ -439,6 +441,13 @@ Final Answer: 最终答案
                     reasoning_chunk = chunk.output.choices[0].message.reasoning_content
                     reasoning_content += reasoning_chunk
                     
+                    # 只在第一个思考chunk时打印标记
+                    if not reasoning_printed:
+                        print(f"[思考] {reasoning_chunk}", end="", flush=True)
+                        reasoning_printed = True
+                    else:
+                        print(f"{reasoning_chunk}", end="", flush=True)
+                    
                     # 回调思考过程
                     if run_manager:
                         run_manager.on_llm_new_token(reasoning_chunk)
@@ -447,6 +456,9 @@ Final Answer: 最终答案
                 elif chunk.output.choices[0].message.content != "":
                     content_chunk = chunk.output.choices[0].message.content
                     answer_content += content_chunk
+                    
+                    # 实时打印回复内容 - 注释掉以避免终端重复显示
+                    # print(f"{content_chunk}", end="", flush=True)
                     
                     # 回调回复内容
                     if run_manager:
@@ -505,7 +517,7 @@ Final Answer: 最终答案
         
         # 添加停止序列
         if stop:
-            params["stop_sequences"] = stop
+            params["stop"] = stop
         
         # 如果有工具绑定，创建包含工具信息的prompt
         if self._tools:
@@ -527,7 +539,13 @@ Final Answer: 最终答案
         if not use_stream:
             # 如果不支持流式，使用非流式API并模拟流式输出
             result = self._non_stream_generate(dashscope_messages, run_manager, **params)
-            message = result.generations[0]["message"]
+            
+            # 正确处理ChatGeneration对象
+            if hasattr(result.generations[0], 'message'):
+                message = result.generations[0].message
+            else:
+                # 如果是字典格式
+                message = result.generations[0]["message"]
             
             # 模拟流式输出
             content = message.content
@@ -540,6 +558,9 @@ Final Answer: 最终答案
             start_time = time.time()
             log.info(f"流式调用模型 {self.model_version}")
             
+            # 标记是否已经打印过思考标记
+            reasoning_printed = False
+            
             try:
                 response = dashscope.Generation.call(
                     model=self.model_version,
@@ -549,6 +570,20 @@ Final Answer: 最终答案
                 )
                 
                 for chunk in response:
+                    # 添加调试信息
+                    log.debug(f"流式chunk类型: {type(chunk)}")
+                    log.debug(f"流式chunk内容: {chunk}")
+                    
+                    # 检查chunk.output是否为None
+                    if chunk.output is None:
+                        log.warning("流式chunk.output为None，跳过")
+                        continue
+                    
+                    # 检查choices是否存在
+                    if not hasattr(chunk.output, 'choices') or not chunk.output.choices:
+                        log.warning("流式chunk.output.choices为空，跳过")
+                        continue
+                    
                     if (chunk.output.choices[0].message.content == "" and 
                         hasattr(chunk.output.choices[0].message, 'reasoning_content') and
                         chunk.output.choices[0].message.reasoning_content == ""):
@@ -559,6 +594,13 @@ Final Answer: 最终答案
                         chunk.output.choices[0].message.reasoning_content != "" and 
                         chunk.output.choices[0].message.content == ""):
                         reasoning_chunk = chunk.output.choices[0].message.reasoning_content
+                        
+                        # 只在第一个思考chunk时打印标记
+                        if not reasoning_printed:
+                            print(f"[思考] {reasoning_chunk}", end="", flush=True)
+                            reasoning_printed = True
+                        else:
+                            print(f"{reasoning_chunk}", end="", flush=True)
                         
                         # 回调思考过程
                         if run_manager:
@@ -573,6 +615,9 @@ Final Answer: 最终答案
                     # 处理回复内容
                     elif chunk.output.choices[0].message.content != "":
                         content_chunk = chunk.output.choices[0].message.content
+                        
+                        # 实时打印回复内容
+                        print(f"{content_chunk}", end="", flush=True)
                         
                         # 回调回复内容
                         if run_manager:
