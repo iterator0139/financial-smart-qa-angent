@@ -1,0 +1,13 @@
+"序号","产品类别","原厂","用途"
+"1","微控制器器件","ST、Freescale、TI、Fujitsu、普
+芯达","嵌入式电子产品主控芯片"
+"2","电源管理器件","ON、Intersil、TI、ST、Microchip、
+普芯达","电子产品系统供电和管理"
+"3","系统管理器件","Intersil、ST、Microchip、ON、
+普芯达","系统电压监控、异常管理"
+"4","通信接口器件","Intersil、TI、ON、ST、Cypress","有线和无线通信收发器"
+"5","信号放大调理器件","TI、Intersil、ON、ST、Microchip","模拟信号放大、调理"
+"6","分立半导体器件","ON、ST","信号放大、整流、电子开关、
+信号箝位、静电防护"
+"7","数字电位器器件","Intersil、ON、Microchip","电压分配调节"
+"8","数据变换器件","TI、Intersil","模拟和数字信号的相互转换"
