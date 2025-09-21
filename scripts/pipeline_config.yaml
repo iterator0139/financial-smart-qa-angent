@@ -1,0 +1,42 @@
+# PDF到向量数据库流程配置文件
+
+# 数据集配置
+dataset:
+  base_dir: "bs_challenge_financial_14b_dataset"  # 数据集基础目录
+  output_dir: "data/reconstructed"  # 输出目录
+  
+# 页面重构配置
+reconstruction:
+  chunk_mode: true  # 使用分块模式
+  chunk_size: 1000  # 分块大小（字符数）
+  overlap_ratio: 0.2  # 重叠比例
+  internal_chunking: false  # 是否在页面内部分块
+  
+# Embedding配置
+embedding:
+  batch_size: 10  # 批处理大小
+  max_chunks: null  # 最大处理chunk数量（null表示无限制）
+  model_name: "text-embedding-v4"  # 模型名称，已更新到v4
+  dimension: 1536  # 向量维度
+  
+# Milvus配置
+milvus:
+  collection_name: "financial_documents"  # 集合名称
+  dimension: 1536  # 向量维度
+  db_path: "milvus_service/data/milvus_vector.db"  # 数据库路径
+  
+# 处理配置
+processing:
+  limit: null  # 限制处理的文档数量（null表示处理所有）
+  skip_existing: true  # 跳过已存在的文档
+  retry_failed: true  # 重试失败的文档
+  max_retries: 3  # 最大重试次数
+  force_restart_from: null  # 强制从指定阶段重新开始：reconstruction, embedding, milvus
+  memory_optimization: true  # 内存优化模式
+  smart_restart_mode: true  # 智能重启模式：已完成reconstruction的跳过embedding/milvus检查，直接重新执行
+  
+# 日志配置
+logging:
+  level: "INFO"  # 日志级别
+  file: "logs/pdf_to_vector_pipeline.log"  # 日志文件
+  console: true  # 是否输出到控制台 

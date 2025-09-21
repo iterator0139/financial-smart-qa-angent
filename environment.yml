@@ -1,0 +1,54 @@
+name: smart-qa # Choose a name for your conda environment
+channels:
+  - pytorch # For PyTorch
+  - defaults
+  - conda-forge
+dependencies:
+  - python=3.9 # Specify your desired Python version
+  - pytorch::pytorch # Or pytorch for CPU version if you don't have a Mac with Metal support for PyTorch
+  - scikit-learn
+  - jieba
+  - pip
+  - pyyaml
+  - watchdog
+  - reportlab
+  - numpy
+  - pandas
+  - pip:
+    - modelscope
+    - transformers
+    - langchain
+    - langchain-huggingface
+    - langgraph
+    - accelerate
+    - tiktoken
+    - einops
+    - dashscope
+    - langchain-core
+    - sentence-transformers
+    - pymilvus
+    - pymysql
+    - langchain-community
+    - langchain-openai
+    - openai
+    - pymupdf
+    - rapidfuzz
+    - camelot-py
+    - opencv-python
+    - pytesseract
+    - pillow
+    - tqdm
+    - colorama
+    - pytest
+    - pytest-cov
+    - pytest-mock
+    - dashvector
+    - ghostscript  # 为camelot-py提供支持
+    - openpyxl     # Excel文件支持
+    - xlrd         # Excel文件支持
+    - tabula-py    # 表格提取备选方案
+    - elasticsearch
+# Note: On macOS you may need to install Tesseract binary via Homebrew:
+#   brew install tesseract tesseract-lang
+# And Chinese language pack:
+#   brew install tesseract-lang # or download chi_sim traineddata to tessdata

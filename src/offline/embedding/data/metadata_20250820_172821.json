@@ -1,0 +1,4128 @@
+[
+  {
+    "text_length": 453,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000001",
+      "page_no": 1,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "df8c62a764ef05a5d032aae2edb0ad4aaf0fd847"
+    }
+  },
+  {
+    "text_length": 781,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000002",
+      "page_no": 2,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "11709ec1bfd10716e06ce526be292d3ec797d60e"
+    }
+  },
+  {
+    "text_length": 671,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000003",
+      "page_no": 3,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "8fba660b6890baf8c523be120719a88826699a63"
+    }
+  },
+  {
+    "text_length": 938,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000004",
+      "page_no": 4,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "c14e71afe35a1a605042aa9c00672687d1de40c9"
+    }
+  },
+  {
+    "text_length": 1173,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000005",
+      "page_no": 5,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "d951bcc18518af9faf3d07ea0fa9ec1e59234b83"
+    }
+  },
+  {
+    "text_length": 2089,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000006",
+      "page_no": 6,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "9ace097220c969de47f12f57a9d79bdddac82a4d"
+    }
+  },
+  {
+    "text_length": 2382,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000007",
+      "page_no": 7,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "067d85f0b30d0f212a2977efc809184838b79c4f"
+    }
+  },
+  {
+    "text_length": 2399,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000008",
+      "page_no": 8,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "2f1c402919e901290defffc7081fbbf1b51e0414"
+    }
+  },
+  {
+    "text_length": 2107,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000009",
+      "page_no": 9,
+      "chunk_idx": 0,
+      "section_path": [],
+      "sha1": "ead0bdabf6e96ecd3ab1904d3d32ad2c21ac37b5"
+    }
+  },
+  {
+    "text_length": 1307,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000010",
+      "page_no": 10,
+      "chunk_idx": 0,
+      "section_path": [
+        "第一节  释  义"
+      ],
+      "sha1": "fb087bd2401e07d6afb0129f2afbb2ac02d816d4"
+    }
+  },
+  {
+    "text_length": 1372,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000011",
+      "page_no": 11,
+      "chunk_idx": 0,
+      "section_path": [
+        "第一节  释  义"
+      ],
+      "sha1": "ab19872a2c1c872b6894c5ada3b6c45ef4a40b7e"
+    }
+  },
+  {
+    "text_length": 1400,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000012",
+      "page_no": 12,
+      "chunk_idx": 0,
+      "section_path": [
+        "第一节  释  义"
+      ],
+      "sha1": "2ff5ffe92579a37dd4d3f03ed96730c39d4645fe"
+    }
+  },
+  {
+    "text_length": 1051,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000013",
+      "page_no": 13,
+      "chunk_idx": 0,
+      "section_path": [
+        "第一节  释  义"
+      ],
+      "sha1": "9152da4c2e6142b17bd331d9855de50359756162"
+    }
+  },
+  {
+    "text_length": 490,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000014",
+      "page_no": 14,
+      "chunk_idx": 0,
+      "section_path": [
+        "第一节  释  义"
+      ],
+      "sha1": "5cc3f93b5584416fa725d6b0eef255e02b482efb"
+    }
+  },
+  {
+    "text_length": 905,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000015",
+      "page_no": 15,
+      "chunk_idx": 0,
+      "section_path": [
+        "第二节  概  览",
+        "一、发行人简介"
+      ],
+      "sha1": "fdce1753545187ae5e34753dd6d68df9beffba43"
+    }
+  },
+  {
+    "text_length": 1316,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000016",
+      "page_no": 16,
+      "chunk_idx": 0,
+      "section_path": [
+        "第二节  概  览",
+        "一、发行人简介"
+      ],
+      "sha1": "9017afe1de5ed9cc576816592bee51c147ec2c75"
+    }
+  },
+  {
+    "text_length": 1383,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000017",
+      "page_no": 17,
+      "chunk_idx": 0,
+      "section_path": [
+        "第二节  概  览",
+        "一、发行人简介"
+      ],
+      "sha1": "4b5924b4adfa06ed34aa9b4dbfef17682d5fa982"
+    }
+  },
+  {
+    "text_length": 1350,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000018",
+      "page_no": 18,
+      "chunk_idx": 0,
+      "section_path": [
+        "第二节  概  览",
+        "一、发行人简介"
+      ],
+      "sha1": "09e1375cab8dbc34ef1ee3a4fef04f5bfea9c9df"
+    }
+  },
+  {
+    "text_length": 1289,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000019",
+      "page_no": 19,
+      "chunk_idx": 0,
+      "section_path": [
+        "第二节  概  览",
+        "一、发行人简介"
+      ],
+      "sha1": "7a1de901210cde0c3fafb62020948d6df43bbb10"
+    }
+  },
+  {
+    "text_length": 1451,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000020",
+      "page_no": 20,
+      "chunk_idx": 0,
+      "section_path": [
+        "第二节  概  览",
+        "一、发行人简介"
+      ],
+      "sha1": "8e1d58ccb3883ced1b3a6c9faa0236bda3382d33"
+    }
+  },
+  {
+    "text_length": 1867,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000021",
+      "page_no": 21,
+      "chunk_idx": 0,
+      "section_path": [
+        "第二节  概  览",
+        "三、发行人主要财务数据及财务指标"
+      ],
+      "sha1": "078bceb38ab94d9a15792b757b198d5ed2024109"
+    }
+  },
+  {
+    "text_length": 1089,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000022",
+      "page_no": 22,
+      "chunk_idx": 0,
+      "section_path": [
+        "第二节  概  览",
+        "五、募集资金用途"
+      ],
+      "sha1": "89f9787146b47936255cf4e6a80826bf8f716d44"
+    }
+  },
+  {
+    "text_length": 780,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000023",
+      "page_no": 23,
+      "chunk_idx": 0,
+      "section_path": [
+        "第三节  本次发行概况",
+        "一、发行人的基本情况"
+      ],
+      "sha1": "2e513837275ead8633836dace86dd54d7c699a1e"
+    }
+  },
+  {
+    "text_length": 971,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000024",
+      "page_no": 24,
+      "chunk_idx": 0,
+      "section_path": [
+        "第三节  本次发行概况",
+        "二、本次发行的基本情况"
+      ],
+      "sha1": "982cda3bd6a1e35c148e08e7e77df305ab37f1af"
+    }
+  },
+  {
+    "text_length": 806,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000025",
+      "page_no": 25,
+      "chunk_idx": 0,
+      "section_path": [
+        "第三节  本次发行概况",
+        "三、本次发行的有关当事人"
+      ],
+      "sha1": "e53530c4f9c8003c04ea8bba2d27cfaf1d8f1dd9"
+    }
+  },
+  {
+    "text_length": 647,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000026",
+      "page_no": 26,
+      "chunk_idx": 0,
+      "section_path": [
+        "第三节  本次发行概况",
+        "三、本次发行的有关当事人"
+      ],
+      "sha1": "af11bad12eeac154f8c8129eb8606082d6b1b0d4"
+    }
+  },
+  {
+    "text_length": 540,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000027",
+      "page_no": 27,
+      "chunk_idx": 0,
+      "section_path": [
+        "第三节  本次发行概况",
+        "五、本次发行上市的重要日期"
+      ],
+      "sha1": "031990a1cb75680eab3fad68cfb6d0eef4491d6e"
+    }
+  },
+  {
+    "text_length": 853,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000028",
+      "page_no": 28,
+      "chunk_idx": 0,
+      "section_path": [
+        "第四节  风险因素",
+        "二、存货风险"
+      ],
+      "sha1": "c2b927c4b2866a8717c6705fb552b3cee6fdd0e0"
+    }
+  },
+  {
+    "text_length": 1066,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000029",
+      "page_no": 29,
+      "chunk_idx": 0,
+      "section_path": [
+        "第四节  风险因素",
+        "四、人力资源风险"
+      ],
+      "sha1": "63fe3ae4601a70d0da9b3e9c20106496bdbac84d"
+    }
+  },
+  {
+    "text_length": 1124,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000030",
+      "page_no": 30,
+      "chunk_idx": 0,
+      "section_path": [
+        "第四节  风险因素",
+        "六、募集资金投资项目风险"
+      ],
+      "sha1": "e644202c4842830249e6a561f5c9a33e7a41aaf6"
+    }
+  },
+  {
+    "text_length": 1210,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000031",
+      "page_no": 31,
+      "chunk_idx": 0,
+      "section_path": [
+        "第四节  风险因素",
+        "九、税收风险"
+      ],
+      "sha1": "de76fe534c7be3ac2e02731eff8b7d7a9cf309a2"
+    }
+  },
+  {
+    "text_length": 1270,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000032",
+      "page_no": 32,
+      "chunk_idx": 0,
+      "section_path": [
+        "第四节  风险因素",
+        "九、税收风险"
+      ],
+      "sha1": "294af7b63ccc4a5d040d252ed6cfa0982fa9601a"
+    }
+  },
+  {
+    "text_length": 864,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000033",
+      "page_no": 33,
+      "chunk_idx": 0,
+      "section_path": [
+        "第四节  风险因素",
+        "十、实际控制人控制的风险"
+      ],
+      "sha1": "3d9623858b64bd632c17bcb320ae13212b60773b"
+    }
+  },
+  {
+    "text_length": 1092,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000034",
+      "page_no": 34,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "一、发行人改制设立情况"
+      ],
+      "sha1": "a0357845aad5e75028caea004acf47edd02f3f43"
+    }
+  },
+  {
+    "text_length": 1141,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000035",
+      "page_no": 35,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "一、发行人改制设立情况"
+      ],
+      "sha1": "69034e71ce33422c79292a83746b941dbf83d4a6"
+    }
+  },
+  {
+    "text_length": 1141,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000036",
+      "page_no": 36,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "二、发行人在资产、业务、人员、财务、机构方面的独立性"
+      ],
+      "sha1": "d2c4acc7c98159e382e87055eb613ba32d0d9851"
+    }
+  },
+  {
+    "text_length": 894,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000037",
+      "page_no": 37,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "四、发行人组织结构"
+      ],
+      "sha1": "e24ea6d3c4d1232b9e6dba3112f363b4bb4ac1a8"
+    }
+  },
+  {
+    "text_length": 469,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000038",
+      "page_no": 38,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "四、发行人组织结构"
+      ],
+      "sha1": "06327cd38b1d9ffec09b76f2eb0e1ec93f7cef1e"
+    }
+  },
+  {
+    "text_length": 531,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000039",
+      "page_no": 39,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "四、发行人组织结构"
+      ],
+      "sha1": "d42decee35f191894c965692506dcb7c74a8236f"
+    }
+  },
+  {
+    "text_length": 1078,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000040",
+      "page_no": 40,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "四、发行人组织结构"
+      ],
+      "sha1": "f9224266f68fcc4a971b5e7fb447e38ee524f91c"
+    }
+  },
+  {
+    "text_length": 1247,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000041",
+      "page_no": 41,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "四、发行人组织结构"
+      ],
+      "sha1": "bc6ffb59e19a29fa69023a6decad446397729c7f"
+    }
+  },
+  {
+    "text_length": 1234,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000042",
+      "page_no": 42,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "五、发行人控股子公司和参股公司情况"
+      ],
+      "sha1": "e3648279d27a58591e6dab3fc47e491eb01cf3c7"
+    }
+  },
+  {
+    "text_length": 1403,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000043",
+      "page_no": 43,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "五、发行人控股子公司和参股公司情况"
+      ],
+      "sha1": "43526ac25caaf349695e20adcae2c7926f1111a6"
+    }
+  },
+  {
+    "text_length": 1305,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000044",
+      "page_no": 44,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "五、发行人控股子公司和参股公司情况"
+      ],
+      "sha1": "dc9a866ac201cd1eb9ad6aae8b79482b22e8dd8b"
+    }
+  },
+  {
+    "text_length": 1377,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000045",
+      "page_no": 45,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "9b3d768f28c0c17ddd6f9a184cf0eca13b8abc62"
+    }
+  },
+  {
+    "text_length": 1432,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000046",
+      "page_no": 46,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "44505c348577bf12974880bb33ee6de5e2865eb2"
+    }
+  },
+  {
+    "text_length": 1420,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000047",
+      "page_no": 47,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "206e17f0a2eca62e23788614aca89b446f2db72b"
+    }
+  },
+  {
+    "text_length": 1378,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000048",
+      "page_no": 48,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "8738c37797d1e2d670141c1ba03ad428f76c5292"
+    }
+  },
+  {
+    "text_length": 1316,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000049",
+      "page_no": 49,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "0f25b2f34349a205b1657c9b3fe7bbb3d2eafc68"
+    }
+  },
+  {
+    "text_length": 1323,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000050",
+      "page_no": 50,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "65c521d41c3136a316e2a3008eadec2ffc584d0a"
+    }
+  },
+  {
+    "text_length": 1264,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000051",
+      "page_no": 51,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "02147ec18c37930c9853b0baaedf50d4c87a625e"
+    }
+  },
+  {
+    "text_length": 1244,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000052",
+      "page_no": 52,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "8f0f48e019d3cc17826f591e98527256e91b8b74"
+    }
+  },
+  {
+    "text_length": 1294,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000053",
+      "page_no": 53,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "六、持有发行人5%以上股份的主要股东及实际控制人的基本情况"
+      ],
+      "sha1": "5491382c21b0bd4196af9a5be09a2ba2ceddc62e"
+    }
+  },
+  {
+    "text_length": 1397,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000054",
+      "page_no": 54,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "七、发行人的股本情况"
+      ],
+      "sha1": "9d49219923848165e53ccd3ad14a0c3538ea78e8"
+    }
+  },
+  {
+    "text_length": 1292,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000055",
+      "page_no": 55,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "七、发行人的股本情况"
+      ],
+      "sha1": "48d8693fd843aced9691bf9a1f505bb259145c3a"
+    }
+  },
+  {
+    "text_length": 1478,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000056",
+      "page_no": 56,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "七、发行人的股本情况"
+      ],
+      "sha1": "029006aca82f9033eb3323f0bbc4a6a8d5437149"
+    }
+  },
+  {
+    "text_length": 1695,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000057",
+      "page_no": 57,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "七、发行人的股本情况"
+      ],
+      "sha1": "2e932a063b801c4c53a2af3c3762b7e5cc4e7d84"
+    }
+  },
+  {
+    "text_length": 1507,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000058",
+      "page_no": 58,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "七、发行人的股本情况"
+      ],
+      "sha1": "87b0828e393679845fbe458bfb5c66d1a38390bd"
+    }
+  },
+  {
+    "text_length": 1309,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000059",
+      "page_no": 59,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "七、发行人的股本情况"
+      ],
+      "sha1": "b9e3cd68b2a997655009885ec67e0fd85b0f290c"
+    }
+  },
+  {
+    "text_length": 1234,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000060",
+      "page_no": 60,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "七、发行人的股本情况"
+      ],
+      "sha1": "0e4bffcb37bdb9602d178274ff4e1102665d31ea"
+    }
+  },
+  {
+    "text_length": 1158,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000061",
+      "page_no": 61,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "八、发行人员工及社会保障情况"
+      ],
+      "sha1": "dff9d019f1b8a57793f3c6a8e351cdbc96a44410"
+    }
+  },
+  {
+    "text_length": 1351,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000062",
+      "page_no": 62,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "八、发行人员工及社会保障情况"
+      ],
+      "sha1": "d0ceb862b4d6ade5c4540db4c01ae4fd28cb0cf9"
+    }
+  },
+  {
+    "text_length": 1640,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000063",
+      "page_no": 63,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "八、发行人员工及社会保障情况"
+      ],
+      "sha1": "0b286ce43e877cbfcbd22dde5d833d908dfc1ad7"
+    }
+  },
+  {
+    "text_length": 1148,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000064",
+      "page_no": 64,
+      "chunk_idx": 0,
+      "section_path": [
+        "第五节  发行人基本情况",
+        "九、持有5%以上股份的主要股东以及作为股东的董事、监事、高级管理人员作出的重要承诺及其履行情况"
+      ],
+      "sha1": "c68401337a448b1ddf221744d6b2c5f13712f053"
+    }
+  },
+  {
+    "text_length": 1265,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000065",
+      "page_no": 65,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "一、发行人主营业务、主要产品及其变化情况"
+      ],
+      "sha1": "0ecfc605ad9c3823ea9efb1adf5a0e55358fdf0e"
+    }
+  },
+  {
+    "text_length": 1461,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000066",
+      "page_no": 66,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "一、发行人主营业务、主要产品及其变化情况"
+      ],
+      "sha1": "5b467c43a336862cfca76d52f873b38ce19a90f6"
+    }
+  },
+  {
+    "text_length": 1405,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000067",
+      "page_no": 67,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "一、发行人主营业务、主要产品及其变化情况"
+      ],
+      "sha1": "80b958954b10a808856b5f832a2eef9e1373a77a"
+    }
+  },
+  {
+    "text_length": 1193,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000068",
+      "page_no": 68,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "7e7fe2af85dbab2346f0f2174640409eff6ed3b9"
+    }
+  },
+  {
+    "text_length": 1238,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000069",
+      "page_no": 69,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "578ac591b2845fc5719f4461c4630e5e4702b3cf"
+    }
+  },
+  {
+    "text_length": 1391,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000070",
+      "page_no": 70,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "d960ec5493e5774ddad43064e5d4ae01dafbad3b"
+    }
+  },
+  {
+    "text_length": 1194,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000071",
+      "page_no": 71,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "0e074cc15ffeab83d973d40a434b459284e4f694"
+    }
+  },
+  {
+    "text_length": 1129,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000072",
+      "page_no": 72,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "1f7867f653cacfd744ceb140aaff2d103bc3d2b6"
+    }
+  },
+  {
+    "text_length": 1176,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000073",
+      "page_no": 73,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "0a929fa46b7d92b115be45fc31555edd99d3676b"
+    }
+  },
+  {
+    "text_length": 1228,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000074",
+      "page_no": 74,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "07b66b17b6311b8b0469b3f30f730ccc99d3cd3c"
+    }
+  },
+  {
+    "text_length": 1049,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000075",
+      "page_no": 75,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "7a8ffeffb29edb507c2754b6b0c7b116ebd221d3"
+    }
+  },
+  {
+    "text_length": 879,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000076",
+      "page_no": 76,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "d048856fd1fa6ed14115ae79a58b24c3f3812a5b"
+    }
+  },
+  {
+    "text_length": 780,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000077",
+      "page_no": 77,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "1bf2c6e20bc312fdda931d328d5af8ff094577cc"
+    }
+  },
+  {
+    "text_length": 696,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000078",
+      "page_no": 78,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "76e48d7f5b4d41ecff78be6176bb838e2dc6ad84"
+    }
+  },
+  {
+    "text_length": 945,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000079",
+      "page_no": 79,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "7df8be33f56672bc7376e869e816bcb7579c0681"
+    }
+  },
+  {
+    "text_length": 1178,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000080",
+      "page_no": 80,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "a841b5f54ccec76452025382912e7b644a91ab39"
+    }
+  },
+  {
+    "text_length": 1217,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000081",
+      "page_no": 81,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "d5d8278b0fa8c14893df581169c1ccc9218e2266"
+    }
+  },
+  {
+    "text_length": 1157,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000082",
+      "page_no": 82,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "c6857e32bbba674919645f2323227a79623bcdfe"
+    }
+  },
+  {
+    "text_length": 849,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000083",
+      "page_no": 83,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "5f050cdcc41ac91051004f8d578cb25d3098730c"
+    }
+  },
+  {
+    "text_length": 948,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000084",
+      "page_no": 84,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "6d49d1bea9c5a8ca91def67fe70868c1a3bba701"
+    }
+  },
+  {
+    "text_length": 1069,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000085",
+      "page_no": 85,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "fcfa03ce3f69f152807e404fac6c63c64fa97553"
+    }
+  },
+  {
+    "text_length": 847,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000086",
+      "page_no": 86,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "fa8f142a720310f13e04c39f18210f8d2c6ffcfb"
+    }
+  },
+  {
+    "text_length": 1232,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000087",
+      "page_no": 87,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "c2d8731ee93b384e30a1e8f00d0ea0da5bafe266"
+    }
+  },
+  {
+    "text_length": 1379,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000088",
+      "page_no": 88,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "二、发行人所处行业的情况"
+      ],
+      "sha1": "3f783440b0736e3b879827a65bec0d47c08ae725"
+    }
+  },
+  {
+    "text_length": 1370,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000089",
+      "page_no": 89,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "65c964dd2b1f8e6acb59cceec77bc098084b08d0"
+    }
+  },
+  {
+    "text_length": 1439,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000090",
+      "page_no": 90,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "b861ebd994bd931206e3b269fc857443f8f8679b"
+    }
+  },
+  {
+    "text_length": 1287,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000091",
+      "page_no": 91,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "1b5388de74e1bfe505dcd22ea885fbc0ad6883aa"
+    }
+  },
+  {
+    "text_length": 1265,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000092",
+      "page_no": 92,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "90fcc61d7c282e980da27b624af77ef4f628c5a3"
+    }
+  },
+  {
+    "text_length": 1168,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000093",
+      "page_no": 93,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "992031ea999683fe80f87c2c3ce5925133bc2374"
+    }
+  },
+  {
+    "text_length": 1144,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000094",
+      "page_no": 94,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "6afc9b18f605004aa0f244d56a7a342684a172f4"
+    }
+  },
+  {
+    "text_length": 1357,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000095",
+      "page_no": 95,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "4d06b705bdd9e8ee9381dceb40ca6887b6727e99"
+    }
+  },
+  {
+    "text_length": 1357,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000096",
+      "page_no": 96,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "bb135129de01630df42bca15acbdbad89121b6eb"
+    }
+  },
+  {
+    "text_length": 1435,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000097",
+      "page_no": 97,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "53437e387d7014720230e4c403d45ee68316c147"
+    }
+  },
+  {
+    "text_length": 1542,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000098",
+      "page_no": 98,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "d7e8d48d516cfacdf99404c21c5c8aa9ba2f71a5"
+    }
+  },
+  {
+    "text_length": 1494,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000099",
+      "page_no": 99,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "fd14efb67e0cb3e798d154155502f639bd65b4ee"
+    }
+  },
+  {
+    "text_length": 1525,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000100",
+      "page_no": 100,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "025d290486a2387808b6ffe0a35384667c269c2d"
+    }
+  },
+  {
+    "text_length": 1363,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000101",
+      "page_no": 101,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "5bd1d19855fc1fe86dd76d434ba2931ef1120fb9"
+    }
+  },
+  {
+    "text_length": 1362,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000102",
+      "page_no": 102,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "三、发行人主营业务的竞争分析"
+      ],
+      "sha1": "36ad3f641ae984c0e8d741419747a082bf9a48dd"
+    }
+  },
+  {
+    "text_length": 1407,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000103",
+      "page_no": 103,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "05508f0f4247098fd2f11c16d0846fd06541d18f"
+    }
+  },
+  {
+    "text_length": 950,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000104",
+      "page_no": 104,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "dc062f9d60cb3c2db4150cf9e50dc13fad0e36a6"
+    }
+  },
+  {
+    "text_length": 748,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000105",
+      "page_no": 105,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "1955de678b9d1a52f711f532c51f86a900e965a1"
+    }
+  },
+  {
+    "text_length": 809,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000106",
+      "page_no": 106,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "a1ee37486e54c5fa6a4161403d82c9a77dad304c"
+    }
+  },
+  {
+    "text_length": 786,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000107",
+      "page_no": 107,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "b91a6e95e9e4ca1e7766c900bc2a5a2314e28ae2"
+    }
+  },
+  {
+    "text_length": 668,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000108",
+      "page_no": 108,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "1c438d6bd0f89b4beabc6976ad1e19dce58844bc"
+    }
+  },
+  {
+    "text_length": 868,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000109",
+      "page_no": 109,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "a7d6379fff3fe0d7c390c917c3872a320239a22c"
+    }
+  },
+  {
+    "text_length": 691,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000110",
+      "page_no": 110,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "ab260d23c0de33434cf4279d3742102d098d17ee"
+    }
+  },
+  {
+    "text_length": 1082,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000111",
+      "page_no": 111,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "3593294134b1f2061b3cf9b7b87ad5988cd6e3b1"
+    }
+  },
+  {
+    "text_length": 953,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000112",
+      "page_no": 112,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "9f1609fcbcd9273c5c0cc3922471d4a23303a68e"
+    }
+  },
+  {
+    "text_length": 884,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000113",
+      "page_no": 113,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "6479a316e1b01fc86a0e67bf3a9ab90857cefcde"
+    }
+  },
+  {
+    "text_length": 733,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000114",
+      "page_no": 114,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "72eb164c9d93dcddd4266a8a8c5d179a7b391509"
+    }
+  },
+  {
+    "text_length": 576,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000115",
+      "page_no": 115,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "a0402fd25bc44893657822bd035e8aee3e853677"
+    }
+  },
+  {
+    "text_length": 427,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000116",
+      "page_no": 116,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "3a7af81a554c0e2f12fc7aef68a70e678a86b61b"
+    }
+  },
+  {
+    "text_length": 468,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000117",
+      "page_no": 117,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "c3e85046a9af3d4a4a4b3a92bb2ef2ccfed2b79c"
+    }
+  },
+  {
+    "text_length": 1133,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000118",
+      "page_no": 118,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "74df60c72ab96eebe33b1fb9159bae4fc3911110"
+    }
+  },
+  {
+    "text_length": 1814,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000119",
+      "page_no": 119,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "cd87e18c046b5fbc5576fab1ccb1eb5dce3622ff"
+    }
+  },
+  {
+    "text_length": 2194,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000120",
+      "page_no": 120,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "824666cee7199df90ad25b97b43ef2cbc6872f8b"
+    }
+  },
+  {
+    "text_length": 2002,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000121",
+      "page_no": 121,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "0333eb3d7441d7de8797832963145f11ca0aaf75"
+    }
+  },
+  {
+    "text_length": 1728,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000122",
+      "page_no": 122,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "d985e1d19a0906cc61e257717025c6be28d46d30"
+    }
+  },
+  {
+    "text_length": 1580,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000123",
+      "page_no": 123,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "a9878a338f7cf99dec4af8f90232444a7b670ef7"
+    }
+  },
+  {
+    "text_length": 1411,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000124",
+      "page_no": 124,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "ae645b0eba88b08e168be3dc833405c6446490e8"
+    }
+  },
+  {
+    "text_length": 1418,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000125",
+      "page_no": 125,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "c7dea831feb5afa0f269f3bcfbe826a6c0dfc403"
+    }
+  },
+  {
+    "text_length": 1456,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000126",
+      "page_no": 126,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "f0f650483b9c14a92c867d77d3745753e8daa48e"
+    }
+  },
+  {
+    "text_length": 1401,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000127",
+      "page_no": 127,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "6a8119f46b641b90a0d4a9df8f757619efa2053a"
+    }
+  },
+  {
+    "text_length": 1224,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000128",
+      "page_no": 128,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "70de74527521f070470d6cafd50b72ffac724d24"
+    }
+  },
+  {
+    "text_length": 1082,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000129",
+      "page_no": 129,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "ee7d5280d74ee838fff9947bd793efd81f593a22"
+    }
+  },
+  {
+    "text_length": 1299,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000130",
+      "page_no": 130,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "5d04c6bb9c62618774d9a1444836f371efedec40"
+    }
+  },
+  {
+    "text_length": 1431,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000131",
+      "page_no": 131,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "9cef8db2b9b459ea820303e6fae804ffd60e9077"
+    }
+  },
+  {
+    "text_length": 1478,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000132",
+      "page_no": 132,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "17584e8efa7bfb891d929a5ba100d2da1278a0dd"
+    }
+  },
+  {
+    "text_length": 1493,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000133",
+      "page_no": 133,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "278185e08bc861e37f714d5eb7c8a03e92a3ebe0"
+    }
+  },
+  {
+    "text_length": 1438,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000134",
+      "page_no": 134,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "d4f30e99221259b134c453e774e61bcf07c59f18"
+    }
+  },
+  {
+    "text_length": 1324,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000135",
+      "page_no": 135,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "5f6f1d2f56110a9a69ca4c91cdf92e7bd931fdff"
+    }
+  },
+  {
+    "text_length": 1301,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000136",
+      "page_no": 136,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "7288355c517e6752854ceb1ceaa7b220b2462dd8"
+    }
+  },
+  {
+    "text_length": 1491,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000137",
+      "page_no": 137,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "2336ad266766c533c3e156393bd1a286cc375017"
+    }
+  },
+  {
+    "text_length": 1489,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000138",
+      "page_no": 138,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "5ecab828899e5c0e5b0744a97f9088f745ff1c8d"
+    }
+  },
+  {
+    "text_length": 1370,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000139",
+      "page_no": 139,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "3c028f56703b8b646e27f0ad68b5472b592f6ef2"
+    }
+  },
+  {
+    "text_length": 1330,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000140",
+      "page_no": 140,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "accd6da14746cd0c12ad1a1780fa9566d9b15cb1"
+    }
+  },
+  {
+    "text_length": 1409,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000141",
+      "page_no": 141,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "50735547322e2a943b79da7678043889e9792a78"
+    }
+  },
+  {
+    "text_length": 1473,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000142",
+      "page_no": 142,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "四、发行人的主要业务情况"
+      ],
+      "sha1": "141449c70777577a4ada55e343c631cbc7d4212b"
+    }
+  },
+  {
+    "text_length": 1464,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000143",
+      "page_no": 143,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "五、与发行人业务相关的主要固定资产和无形资产"
+      ],
+      "sha1": "d67b3fd0cef045dec03e8211fa0a37163b1a613d"
+    }
+  },
+  {
+    "text_length": 1456,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000144",
+      "page_no": 144,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "五、与发行人业务相关的主要固定资产和无形资产"
+      ],
+      "sha1": "ed6c4270b3ac9927d5b98b636b6264903992d9be"
+    }
+  },
+  {
+    "text_length": 1542,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000145",
+      "page_no": 145,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "五、与发行人业务相关的主要固定资产和无形资产"
+      ],
+      "sha1": "c2456a392140327e42e7b0beb621ce9c53a85fd1"
+    }
+  },
+  {
+    "text_length": 1555,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000146",
+      "page_no": 146,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "五、与发行人业务相关的主要固定资产和无形资产"
+      ],
+      "sha1": "ce5c58ae9a7384591a233dfbaef39863ad565b21"
+    }
+  },
+  {
+    "text_length": 1462,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000147",
+      "page_no": 147,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "六、特许经营权"
+      ],
+      "sha1": "e9408e3dd04a3fa5f6f63f2948944a2deac989e6"
+    }
+  },
+  {
+    "text_length": 1463,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000148",
+      "page_no": 148,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "七、主要产品的核心技术情况"
+      ],
+      "sha1": "b71bc08e76c96d791acfe281f383004c69c75376"
+    }
+  },
+  {
+    "text_length": 1436,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000149",
+      "page_no": 149,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "七、主要产品的核心技术情况"
+      ],
+      "sha1": "db75f53ed4520b119c630f4a207ddbfbe41ca3a0"
+    }
+  },
+  {
+    "text_length": 1557,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000150",
+      "page_no": 150,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "八、公司技术研发情况"
+      ],
+      "sha1": "75ad16c1cb48265e84d635ad8940006c2b3a2212"
+    }
+  },
+  {
+    "text_length": 1998,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000151",
+      "page_no": 151,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "八、公司技术研发情况"
+      ],
+      "sha1": "be179c818c3e25b94c720e48bd94310f7f87a316"
+    }
+  },
+  {
+    "text_length": 1562,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000152",
+      "page_no": 152,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "八、公司技术研发情况"
+      ],
+      "sha1": "213a348d702d12408f3a8ce21ef414fa867d38f3"
+    }
+  },
+  {
+    "text_length": 1247,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000153",
+      "page_no": 153,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "八、公司技术研发情况"
+      ],
+      "sha1": "9c36ea57df33417b31505111e160f2cbec329717"
+    }
+  },
+  {
+    "text_length": 1111,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000154",
+      "page_no": 154,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "十、公司境外经营情况"
+      ],
+      "sha1": "de5ce046fbc2490a6285c327f07ff56503c45e92"
+    }
+  },
+  {
+    "text_length": 591,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000155",
+      "page_no": 155,
+      "chunk_idx": 0,
+      "section_path": [
+        "第六节  业务和技术",
+        "十、公司境外经营情况"
+      ],
+      "sha1": "8fcc55be74d18276e70a27ec6c67f58745ba86aa"
+    }
+  },
+  {
+    "text_length": 970,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000156",
+      "page_no": 156,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "一、同业竞争情况"
+      ],
+      "sha1": "5f4579cae739d66998538f50efc26fa15a1054bc"
+    }
+  },
+  {
+    "text_length": 1005,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000157",
+      "page_no": 157,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "f7bdb9fc78401d24899b311a15b3ff3610e3ab3d"
+    }
+  },
+  {
+    "text_length": 952,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000158",
+      "page_no": 158,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "275fa55305660fe8527e40e67cb73c7f9527e9d1"
+    }
+  },
+  {
+    "text_length": 1208,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000159",
+      "page_no": 159,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "c3f0df343570e6a0933060cdbc87d79383f7e312"
+    }
+  },
+  {
+    "text_length": 1413,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000160",
+      "page_no": 160,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "634f817033e4b27a836f32b373dc197db5f84b55"
+    }
+  },
+  {
+    "text_length": 1561,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000161",
+      "page_no": 161,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "c8ab68d9fcf1b59abebecd2138578f503ea9f87e"
+    }
+  },
+  {
+    "text_length": 1380,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000162",
+      "page_no": 162,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "a0d66df31990aba9333b57941886a4d1da543d03"
+    }
+  },
+  {
+    "text_length": 1555,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000163",
+      "page_no": 163,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "6709a37a58d5ca8d347ac36611d6f24e4f943a90"
+    }
+  },
+  {
+    "text_length": 1551,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000164",
+      "page_no": 164,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "9c92e0803e4371e5273a48544e36eb6989658fc3"
+    }
+  },
+  {
+    "text_length": 1482,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000165",
+      "page_no": 165,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "d4fa8a07b59d2f4c8df39eb6d3fbd67d7a213ea5"
+    }
+  },
+  {
+    "text_length": 1438,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000166",
+      "page_no": 166,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "30c834c71554be88cd8cdbd7524bf9b1a8ae1341"
+    }
+  },
+  {
+    "text_length": 1476,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000167",
+      "page_no": 167,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "507b23e08e4c44ba17a47b6ed0ec7478dd93af2f"
+    }
+  },
+  {
+    "text_length": 1596,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000168",
+      "page_no": 168,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "9e33bd0e172c98105f7c757db9447067bc95e582"
+    }
+  },
+  {
+    "text_length": 1590,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000169",
+      "page_no": 169,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "9e0d7f39c4fd50b96e58c7566d510a714341870a"
+    }
+  },
+  {
+    "text_length": 1347,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000170",
+      "page_no": 170,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "82ad0fe25796a4e6f2c7c5ea6a7e03e1ea66a426"
+    }
+  },
+  {
+    "text_length": 1267,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000171",
+      "page_no": 171,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "fd5b5855e5b836ee9742e3a7f405a520849d1ce2"
+    }
+  },
+  {
+    "text_length": 979,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000172",
+      "page_no": 172,
+      "chunk_idx": 0,
+      "section_path": [
+        "第七节  同业竞争与关联交易",
+        "二、关联方及关联交易"
+      ],
+      "sha1": "6ca58bc4952a4cb475f62d3ab09cb18d71cc239b"
+    }
+  },
+  {
+    "text_length": 1137,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000173",
+      "page_no": 173,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "一、董事、监事、高级管理人员与其他核心人员简介"
+      ],
+      "sha1": "7ab101fc7e6bf2f28d15c6fe0e52495c33ffae7b"
+    }
+  },
+  {
+    "text_length": 1439,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000174",
+      "page_no": 174,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "一、董事、监事、高级管理人员与其他核心人员简介"
+      ],
+      "sha1": "72ddd13cd84fc494bc399b49b4a0cf56d57b4294"
+    }
+  },
+  {
+    "text_length": 1335,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000175",
+      "page_no": 175,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "一、董事、监事、高级管理人员与其他核心人员简介"
+      ],
+      "sha1": "b13d9cf8b04b6854fab9fabc2088519a13086d8f"
+    }
+  },
+  {
+    "text_length": 1065,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000176",
+      "page_no": 176,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "一、董事、监事、高级管理人员与其他核心人员简介"
+      ],
+      "sha1": "4d56eae00727f360ec7dbcf27e0d65bb2080cff1"
+    }
+  },
+  {
+    "text_length": 1066,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000177",
+      "page_no": 177,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "二、董事、监事、高级管理人员、其他核心人员及其近亲属持股情况"
+      ],
+      "sha1": "6a50584d725e48a568da073c7bfb15bbf51bc890"
+    }
+  },
+  {
+    "text_length": 1487,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000178",
+      "page_no": 178,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "二、董事、监事、高级管理人员、其他核心人员及其近亲属持股情况"
+      ],
+      "sha1": "522e24cb866ce343220287e4272a96ef799b6629"
+    }
+  },
+  {
+    "text_length": 2010,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000179",
+      "page_no": 179,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "二、董事、监事、高级管理人员、其他核心人员及其近亲属持股情况"
+      ],
+      "sha1": "dfece7022bb7e881d6d96fc30492e35eb892fb50"
+    }
+  },
+  {
+    "text_length": 2050,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000180",
+      "page_no": 180,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "二、董事、监事、高级管理人员、其他核心人员及其近亲属持股情况"
+      ],
+      "sha1": "6088eec7a4e8de49dc5e53c4d514f7bc42318d2b"
+    }
+  },
+  {
+    "text_length": 1581,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000181",
+      "page_no": 181,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "三、董事、监事、高级管理人员及其他核心人员的其他对外投资情况"
+      ],
+      "sha1": "5af21237451c71df7b87e137819e549807467d86"
+    }
+  },
+  {
+    "text_length": 1249,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000182",
+      "page_no": 182,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "四、董事、监事、高级管理人员及其他核心人员的薪酬情况"
+      ],
+      "sha1": "68f252f735c2b6cc9c17af5ad4689aba6db6b895"
+    }
+  },
+  {
+    "text_length": 1293,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000183",
+      "page_no": 183,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "五、董事、监事、高级管理人员及其他核心人员的兼职情况"
+      ],
+      "sha1": "28150ff1b55049c5854719c4a21f5739c4c56d96"
+    }
+  },
+  {
+    "text_length": 1266,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000184",
+      "page_no": 184,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "五、董事、监事、高级管理人员及其他核心人员的兼职情况"
+      ],
+      "sha1": "94a3a32375b191293ff28fdc8b8631c4e78835c5"
+    }
+  },
+  {
+    "text_length": 1145,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000185",
+      "page_no": 185,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "六、董事、监事、高级管理人员及其他核心人员相互之间存在的亲属关系"
+      ],
+      "sha1": "1d0b4fc453c7af5a0c0ffec7357f9511bb2bacb9"
+    }
+  },
+  {
+    "text_length": 982,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000186",
+      "page_no": 186,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "九、董事、监事、高级管理人员在近两年及一期变动情况"
+      ],
+      "sha1": "19f362b22a85ed29fd6722033f955c2dd0fd721d"
+    }
+  },
+  {
+    "text_length": 967,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000187",
+      "page_no": 187,
+      "chunk_idx": 0,
+      "section_path": [
+        "第八节  董事、监事、高级管理人员与其他核心人员",
+        "九、董事、监事、高级管理人员在近两年及一期变动情况"
+      ],
+      "sha1": "17023696942d37222e9b50aa01714c1061ba8b5b"
+    }
+  },
+  {
+    "text_length": 1175,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000188",
+      "page_no": 188,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "165c85e36b7ad93c156d092e164abd9f24ddf69c"
+    }
+  },
+  {
+    "text_length": 1369,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000189",
+      "page_no": 189,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "a657d9bfec08eca9891c1a76b175bf672142494a"
+    }
+  },
+  {
+    "text_length": 1238,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000190",
+      "page_no": 190,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "701d434687927fc1a7e468b8efb31dc54d0b708f"
+    }
+  },
+  {
+    "text_length": 1218,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000191",
+      "page_no": 191,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "a5795fb35642b17c5c4568ca6d78d52fb37973cb"
+    }
+  },
+  {
+    "text_length": 1300,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000192",
+      "page_no": 192,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "6b5692751b92e3876a8b2f8d20f208214b3c6847"
+    }
+  },
+  {
+    "text_length": 1240,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000193",
+      "page_no": 193,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "8d937e9aa9fb2e927c23eebed45b251ba03ff04e"
+    }
+  },
+  {
+    "text_length": 1221,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000194",
+      "page_no": 194,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "3ec81407b6fbb549a1c7bf66970b333fae13c486"
+    }
+  },
+  {
+    "text_length": 1321,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000195",
+      "page_no": 195,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "b084fd2794bb22940c8bdf52fe314e854a371328"
+    }
+  },
+  {
+    "text_length": 1345,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000196",
+      "page_no": 196,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "5ff5fb56ac236a23d6cf2c8eb95a134d6494fa2e"
+    }
+  },
+  {
+    "text_length": 1349,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000197",
+      "page_no": 197,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "二、发行人三会制度及相关制度的建立健全及运行情况"
+      ],
+      "sha1": "05bd88569a0181cf53d1ea2b58b53015c337dad8"
+    }
+  },
+  {
+    "text_length": 1196,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000198",
+      "page_no": 198,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "五、发行人内部控制制度情况"
+      ],
+      "sha1": "9a98244690117850796ed86866b1d6d857cdb9ec"
+    }
+  },
+  {
+    "text_length": 1246,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000199",
+      "page_no": 199,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "六、发行人对外投资和对外担保制度情况"
+      ],
+      "sha1": "b3af80cbdbec34a3061cb5d66d0d8a002c5836d4"
+    }
+  },
+  {
+    "text_length": 1316,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000200",
+      "page_no": 200,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "六、发行人对外投资和对外担保制度情况"
+      ],
+      "sha1": "118e95629f9728f564ad87b4c584cc537e1069f3"
+    }
+  },
+  {
+    "text_length": 1175,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000201",
+      "page_no": 201,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "六、发行人对外投资和对外担保制度情况"
+      ],
+      "sha1": "1069b2ea97909524e8ba5a31a1ccb01cab85fe78"
+    }
+  },
+  {
+    "text_length": 752,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000202",
+      "page_no": 202,
+      "chunk_idx": 0,
+      "section_path": [
+        "第九节  公司治理",
+        "七、发行人投资者权益保护情况"
+      ],
+      "sha1": "8c664c44231a6086561c8a20ff737289ab3ced34"
+    }
+  },
+  {
+    "text_length": 901,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000203",
+      "page_no": 203,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "91f9f17f5e429393a02621412cd9afa8d070183b"
+    }
+  },
+  {
+    "text_length": 1568,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000204",
+      "page_no": 204,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "2e42bf8e25a06d6e2c9e5784e944a495c1939046"
+    }
+  },
+  {
+    "text_length": 2024,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000205",
+      "page_no": 205,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "1b6ade3bab1fa1832ac8a4e33dd35603c1699768"
+    }
+  },
+  {
+    "text_length": 2271,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000206",
+      "page_no": 206,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "748496fc6dd52a280583d9069acb4198d62443cf"
+    }
+  },
+  {
+    "text_length": 2543,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000207",
+      "page_no": 207,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "77d18cf479ddbb2a612f645175f8ad216628c95e"
+    }
+  },
+  {
+    "text_length": 1696,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000208",
+      "page_no": 208,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "6139aa7e50855793f52fed060313d07d1e6b550c"
+    }
+  },
+  {
+    "text_length": 1552,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000209",
+      "page_no": 209,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "78b2dfa33f5289f8a1f1fddf08fdfb64e1c201c6"
+    }
+  },
+  {
+    "text_length": 1545,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000210",
+      "page_no": 210,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "6ea41b3736cecc0e2a670cc0127fbab1c71eed2b"
+    }
+  },
+  {
+    "text_length": 1674,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000211",
+      "page_no": 211,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "30170afe58e823bd56e4b310ec03717a288be007"
+    }
+  },
+  {
+    "text_length": 1755,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000212",
+      "page_no": 212,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "aa48163b4967e013282678e1077ebe753b4d4e72"
+    }
+  },
+  {
+    "text_length": 1792,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000213",
+      "page_no": 213,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "61c0cb1359a85e21691a543a3941f62067333691"
+    }
+  },
+  {
+    "text_length": 1862,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000214",
+      "page_no": 214,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "一、财务报表及其审计意见"
+      ],
+      "sha1": "99d62879d75aff44766068fa1886d9e466e07727"
+    }
+  },
+  {
+    "text_length": 2351,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000215",
+      "page_no": 215,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        " "
+      ],
+      "sha1": "2f4f76e68e22fa40f894e181033367cda73ffb07"
+    }
+  },
+  {
+    "text_length": 1430,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000216",
+      "page_no": 216,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        " "
+      ],
+      "sha1": "353f964f3109f8d907e6cd1f28954717ac04cd6c"
+    }
+  },
+  {
+    "text_length": 1235,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000217",
+      "page_no": 217,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        " "
+      ],
+      "sha1": "1eb05269c5a5ef344068ceecacddddd4ed4c6e3c"
+    }
+  },
+  {
+    "text_length": 1263,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000218",
+      "page_no": 218,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        " "
+      ],
+      "sha1": "4f2b113611d7fae147dd54bfeb77ae2f11ff47d0"
+    }
+  },
+  {
+    "text_length": 1332,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000219",
+      "page_no": 219,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        " "
+      ],
+      "sha1": "e12660d2c1f7f5fea2b87e3b86292234267a9cfa"
+    }
+  },
+  {
+    "text_length": 1089,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000220",
+      "page_no": 220,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "38c5cd39ef450b1b4730c6fdfade8a4648c61c0e"
+    }
+  },
+  {
+    "text_length": 1146,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000221",
+      "page_no": 221,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "a8deb6090867199a16e396c83db7d007a2855676"
+    }
+  },
+  {
+    "text_length": 1087,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000222",
+      "page_no": 222,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "56481da97a2eba1391068435aa8666f2662623d7"
+    }
+  },
+  {
+    "text_length": 1110,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000223",
+      "page_no": 223,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "e9e1ad3da2763a29d40d3af2942a2af027f65ce5"
+    }
+  },
+  {
+    "text_length": 1053,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000224",
+      "page_no": 224,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "be6b6eff5ea9fdce93f559fec25824664b57b089"
+    }
+  },
+  {
+    "text_length": 1162,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000225",
+      "page_no": 225,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "aaf265db23c3433e97edfbe1d82f199d24bc0595"
+    }
+  },
+  {
+    "text_length": 1346,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000226",
+      "page_no": 226,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "cdf19e05447a41a4dadde203d025512780e193b1"
+    }
+  },
+  {
+    "text_length": 1292,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000227",
+      "page_no": 227,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "20d404a64508b958a320cd8618f4c9595ac2b029"
+    }
+  },
+  {
+    "text_length": 1078,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000228",
+      "page_no": 228,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "16c3a5145c928033336fee825a687d025c7fa147"
+    }
+  },
+  {
+    "text_length": 1010,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000229",
+      "page_no": 229,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "07baaaae4c316311815071a159740c9366881ccf"
+    }
+  },
+  {
+    "text_length": 1044,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000230",
+      "page_no": 230,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "144ce210bee8f11548b425bc2a5aaaf07853283e"
+    }
+  },
+  {
+    "text_length": 1058,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000231",
+      "page_no": 231,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "7032b68369f0facaf300f7b6b375847ecc3de0d6"
+    }
+  },
+  {
+    "text_length": 1089,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000232",
+      "page_no": 232,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "9c16bf092704bd8dfb35ccabd9d4fcbff3571576"
+    }
+  },
+  {
+    "text_length": 1126,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000233",
+      "page_no": 233,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "0162e2177d8ff223e9b7b7c970cbf7ee64a62af1"
+    }
+  },
+  {
+    "text_length": 1157,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000234",
+      "page_no": 234,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "a398876d894ec5c42f14e7f2e9b2cdaf729766ee"
+    }
+  },
+  {
+    "text_length": 1214,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000235",
+      "page_no": 235,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "653cb6f887404e0f9c73446800f7aece822aadde"
+    }
+  },
+  {
+    "text_length": 1209,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000236",
+      "page_no": 236,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "c21fe121f19edfbe3a739f3ebe7398ce5779cd1b"
+    }
+  },
+  {
+    "text_length": 1344,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000237",
+      "page_no": 237,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "a3824c2aaf01484088eba30b2fd215f09115d440"
+    }
+  },
+  {
+    "text_length": 1334,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000238",
+      "page_no": 238,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "03ae8b9996690af0b1b0c3dec1524a93c9a60b16"
+    }
+  },
+  {
+    "text_length": 1270,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000239",
+      "page_no": 239,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "3a746fd0b81af8e0cd263838790a821b952a7e98"
+    }
+  },
+  {
+    "text_length": 1310,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000240",
+      "page_no": 240,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "bbc30738873ec505d81a3ed37e59228184d2df14"
+    }
+  },
+  {
+    "text_length": 1144,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000241",
+      "page_no": 241,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "22aa54f43975dc53148f222f8dd457361a162d3b"
+    }
+  },
+  {
+    "text_length": 1136,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000242",
+      "page_no": 242,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "三、主要会计政策和会计估计"
+      ],
+      "sha1": "49831cef3aaa4d824855a4b1f21a1c775a9d701f"
+    }
+  },
+  {
+    "text_length": 1396,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000243",
+      "page_no": 243,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "四、执行的主要税收政策、缴纳的主要税种"
+      ],
+      "sha1": "ed7a229353ee9f6342283f949d1db93362a9e8ad"
+    }
+  },
+  {
+    "text_length": 2216,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000244",
+      "page_no": 244,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "五、分部信息"
+      ],
+      "sha1": "3c4b0cd89096b6c007dabf871569db4336257021"
+    }
+  },
+  {
+    "text_length": 2573,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000245",
+      "page_no": 245,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "五、分部信息"
+      ],
+      "sha1": "2d030d88ffca69c77e6cf75caada38ee187344b8"
+    }
+  },
+  {
+    "text_length": 2145,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000246",
+      "page_no": 246,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "六、经注册会计师核验的非经常性损益明细表"
+      ],
+      "sha1": "448814ecc768f0027a6e8131f44a50ff343faf63"
+    }
+  },
+  {
+    "text_length": 1701,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000247",
+      "page_no": 247,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "六、经注册会计师核验的非经常性损益明细表"
+      ],
+      "sha1": "7fafe752b7df57fca4991576409aa74cbe884a2e"
+    }
+  },
+  {
+    "text_length": 1691,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000248",
+      "page_no": 248,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "七、最近三年及一期的主要财务指标"
+      ],
+      "sha1": "c821d6ee9d0354b1c19bb1bcc96ceef92da39823"
+    }
+  },
+  {
+    "text_length": 1533,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000249",
+      "page_no": 249,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "七、最近三年及一期的主要财务指标"
+      ],
+      "sha1": "8496cc148096bcb93bb5c6de8e510c9145e53e3a"
+    }
+  },
+  {
+    "text_length": 1266,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000250",
+      "page_no": 250,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "九、发行人资产评估情况"
+      ],
+      "sha1": "9972c087b1a76187daebe0f0dc4def8bb1725200"
+    }
+  },
+  {
+    "text_length": 1355,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000251",
+      "page_no": 251,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十、发行人历次验资情况及设立时投入资产的计量属性"
+      ],
+      "sha1": "64822f411e853d329ef2dcf82b7a5f04cb570ccf"
+    }
+  },
+  {
+    "text_length": 1558,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000252",
+      "page_no": 252,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十、发行人历次验资情况及设立时投入资产的计量属性"
+      ],
+      "sha1": "5684eddb04960bb08d082c32d38613f7a160ea4b"
+    }
+  },
+  {
+    "text_length": 1445,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000253",
+      "page_no": 253,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十、发行人历次验资情况及设立时投入资产的计量属性"
+      ],
+      "sha1": "21758eadbadb4133a1d016c042982e39344636db"
+    }
+  },
+  {
+    "text_length": 1238,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000254",
+      "page_no": 254,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "2adc3c723b5ff399711a5b69cad75e299ab685a1"
+    }
+  },
+  {
+    "text_length": 1475,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000255",
+      "page_no": 255,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "8a887e99b3df2bed22e13235b1bd70c59c61ab85"
+    }
+  },
+  {
+    "text_length": 1852,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000256",
+      "page_no": 256,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "475a6c7bb32c80b504e9d7ea5f0bfdeb3a916235"
+    }
+  },
+  {
+    "text_length": 1805,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000257",
+      "page_no": 257,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "8550873bcd68938096309db0205ce8442a73f974"
+    }
+  },
+  {
+    "text_length": 1735,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000258",
+      "page_no": 258,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "197781116d5cc2063275d43bade1801e619a1814"
+    }
+  },
+  {
+    "text_length": 1732,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000259",
+      "page_no": 259,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "a1d0ab569919f6abaa79abfc5143ec1d4642ea01"
+    }
+  },
+  {
+    "text_length": 1687,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000260",
+      "page_no": 260,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "0e9808ed505786a135a1c3fe4dcec69ae094a005"
+    }
+  },
+  {
+    "text_length": 1480,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000261",
+      "page_no": 261,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "77e6419ad85b1295da20ace3b0fc46f331e1b986"
+    }
+  },
+  {
+    "text_length": 1367,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000262",
+      "page_no": 262,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "5001e6bacb5cfd9def0295b3f0bed340a40a320f"
+    }
+  },
+  {
+    "text_length": 1650,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000263",
+      "page_no": 263,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "090033ad6d5073818488182bb3678de3eb699d89"
+    }
+  },
+  {
+    "text_length": 1622,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000264",
+      "page_no": 264,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "d2b5d80474527eda9a18ae83001e6569a7ceb9c0"
+    }
+  },
+  {
+    "text_length": 1594,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000265",
+      "page_no": 265,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "deb65c0fbc0b9fad7699172c04b2438ca2b0a8d9"
+    }
+  },
+  {
+    "text_length": 1568,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000266",
+      "page_no": 266,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "76b0e994aad76354c67d0b591d139530a1109141"
+    }
+  },
+  {
+    "text_length": 1622,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000267",
+      "page_no": 267,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "736924b7c1d27f923344011b29efc835d89c9065"
+    }
+  },
+  {
+    "text_length": 1687,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000268",
+      "page_no": 268,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "2e122ffb4806149f55e741631afb6fd3ee2a134a"
+    }
+  },
+  {
+    "text_length": 1641,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000269",
+      "page_no": 269,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "852b854e61ec6672cd60ba37880e5f7fd66a80a6"
+    }
+  },
+  {
+    "text_length": 1932,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000270",
+      "page_no": 270,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "40e1da6937a11b91d43a60fdfc8bb3d0b20a1ae9"
+    }
+  },
+  {
+    "text_length": 1947,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000271",
+      "page_no": 271,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "0a5674de2bc465243b76d332f7536c7a2d0ab01e"
+    }
+  },
+  {
+    "text_length": 1736,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000272",
+      "page_no": 272,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "57f207fe3b8182da45a5197cb0336c5f9da18588"
+    }
+  },
+  {
+    "text_length": 1554,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000273",
+      "page_no": 273,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "c86ef4fb2712606e891477b067fe684a65dac990"
+    }
+  },
+  {
+    "text_length": 1424,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000274",
+      "page_no": 274,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "e587f4c36b30d0cdd01a0545ad219e1e6ac0a9ad"
+    }
+  },
+  {
+    "text_length": 1393,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000275",
+      "page_no": 275,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十二、财务状况分析"
+      ],
+      "sha1": "be4ea8edf3a139e0e8cd8e8bc6bc987f828aaf08"
+    }
+  },
+  {
+    "text_length": 1153,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000276",
+      "page_no": 276,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "48d2e349e42de745ead5685222929ae02f22dd7d"
+    }
+  },
+  {
+    "text_length": 1204,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000277",
+      "page_no": 277,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "13b467b3eaf7dcceaadac5ab6a6c7edd137e67a3"
+    }
+  },
+  {
+    "text_length": 1884,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000278",
+      "page_no": 278,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "40fa8d6769e689f4cb52fd405aa4e9dcd6a2cf1a"
+    }
+  },
+  {
+    "text_length": 1413,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000279",
+      "page_no": 279,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "3c6d04dbab183f8fac3a7f050c220f28e8d548e0"
+    }
+  },
+  {
+    "text_length": 1769,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000280",
+      "page_no": 280,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "cd8619e236ac77547492c377ccbf6b21b93b71ae"
+    }
+  },
+  {
+    "text_length": 1964,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000281",
+      "page_no": 281,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "2a1fd3acdf3df744d4d0c6745d683fdf970ebf8b"
+    }
+  },
+  {
+    "text_length": 1783,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000282",
+      "page_no": 282,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "92b26299cb8e0e35d17db8f656c4ffc7b90386f9"
+    }
+  },
+  {
+    "text_length": 1797,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000283",
+      "page_no": 283,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "eb7ee86f77ae5bddc652cc6b9d3a74ff3ccdbee4"
+    }
+  },
+  {
+    "text_length": 1781,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000284",
+      "page_no": 284,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "9e73dbb71e5ac3fd2bc4e65edfffa4931bc2eda5"
+    }
+  },
+  {
+    "text_length": 1734,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000285",
+      "page_no": 285,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "97a9cc6b368c4d7c93301255e7b8d8d3a1670369"
+    }
+  },
+  {
+    "text_length": 1905,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000286",
+      "page_no": 286,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "ddfe6efb0f994a6fdf969f848d84c66525267c95"
+    }
+  },
+  {
+    "text_length": 2136,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000287",
+      "page_no": 287,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "738c4966fad7555dd10c07b7ab07098ac01507c7"
+    }
+  },
+  {
+    "text_length": 1728,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000288",
+      "page_no": 288,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "cef15e83f3b4c6fe4ab31a1a3ffdd2f4de5eca12"
+    }
+  },
+  {
+    "text_length": 1500,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000289",
+      "page_no": 289,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "4e1f51fbea7c5c8c7ce039124a8147ac690a7a7b"
+    }
+  },
+  {
+    "text_length": 1531,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000290",
+      "page_no": 290,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "9420e54c27a2f404b90af063997106a464dd5567"
+    }
+  },
+  {
+    "text_length": 1702,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000291",
+      "page_no": 291,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "cb87f615a66da4254cc6f9567ac37bcd764761bf"
+    }
+  },
+  {
+    "text_length": 1735,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000292",
+      "page_no": 292,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "664901e85ee40a7ab7c8f2d0e9fee38b9b822957"
+    }
+  },
+  {
+    "text_length": 1662,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000293",
+      "page_no": 293,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "ee934283afbce8ffa4fb8bd55d2fe45aa5936e02"
+    }
+  },
+  {
+    "text_length": 1814,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000294",
+      "page_no": 294,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "0b1247513f5fdd5498cecbff1d4c1946819ab2a7"
+    }
+  },
+  {
+    "text_length": 1713,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000295",
+      "page_no": 295,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "58c88727dcf47128c3c9c0ebe810e8204eadad8e"
+    }
+  },
+  {
+    "text_length": 1840,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000296",
+      "page_no": 296,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十三、盈利能力分析"
+      ],
+      "sha1": "60653746325543434d1c7a13b9a5b63a25832f22"
+    }
+  },
+  {
+    "text_length": 2070,
+    "metadata": {
+      "doc_id": "0b46f7a2d67b5b59ad67cafffa0e12a9f0837790",
+      "chunk_id": "chunk_000297",
+      "page_no": 297,
+      "chunk_idx": 0,
+      "section_path": [
+        "第十节  财务会计信息与管理层分析",
+        "十四、发行人现金流量分析"
+      ],
+      "sha1": "bf427260da987c6377be4248ad0ed74db2fcefaf"
+    }
+  }
+]

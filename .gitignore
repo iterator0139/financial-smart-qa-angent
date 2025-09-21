@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.venv/
+*.log
+.idea/
+.vscode/
+bs_challenge_financial_14b_dataset/
+
+# 大文件 - 暂时不上传
+milvus_service/data/milvus_vector.db
+milvus_service/data/*.db 
