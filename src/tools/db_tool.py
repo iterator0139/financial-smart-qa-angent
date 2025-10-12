@@ -28,7 +28,7 @@ def query_db(sql: str, params: Optional[Dict[str, Any]] = None) -> str:
         return result
     except Exception as e:
         log.error(f"[Error] query_db: {e}")
-        return ""
+        raise  # 重新抛出异常，让上层处理
 
 
 def check_db_info() -> str:

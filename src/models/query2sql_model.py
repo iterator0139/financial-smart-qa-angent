@@ -80,7 +80,13 @@ class Query2SQLModel:
         else:
             return None
 
-    def call_llm(self) -> dict:
+    def call_llm(self, template_variables_override: dict = None) -> dict:
+        """
+        调用LLM生成结果
+        
+        Args:
+            template_variables_override: 可选的模板变量覆盖字典，用于覆盖初始化时的模板变量
+        """
         # 使用 Jinja2 风格的模板语法
         prompt = ChatPromptTemplate.from_template(
             self.prompt,
@@ -89,23 +95,28 @@ class Query2SQLModel:
         # 创建链
         chain = prompt | self.qwen_llm
         
+        # 合并模板变量：默认值 + 覆盖值
+        template_vars = self.template_variables.copy()
+        if template_variables_override:
+            template_vars.update(template_variables_override)
+        
         # 查看拼接后的prompt
-        formatted_messages = prompt.format_messages(**self.template_variables)
+        formatted_messages = prompt.format_messages(**template_vars)
         self.log.info(f"{self.node_name} prompt内容:")
         for message in formatted_messages:
             self.log.info(f"Role: {message.type}, Content: {message.content}")
-        
-        # 调用模型，添加停止序列
+        # 启用思考模式（针对支持的模型）
+        params = {}
+        if self.model in ['qwen-plus-2025-09-11', 'qwen-plus-2025-04-28', 'qwq-plus', 'qwq-32b']:
+            params["enable_thinking"] = True
+            params["enable_search"] = False
+            params["result_format"] = "message"      # 思考模式必需
+            params["incremental_output"] = True      # 流式思考模式必需
         try:
-            # 设置停止序列，确保模型在生成完SQL后停止
-            stop_sequences = [
-
-            ]
             
-            # 直接调用模型，而不是通过链，这样可以传递停止序列
             result = self.qwen_llm.invoke(
                 formatted_messages,
-                stop=stop_sequences
+                params=params
             )
             
             # 检查是否有思考过程

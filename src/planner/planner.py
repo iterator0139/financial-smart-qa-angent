@@ -754,7 +754,7 @@ def main():
     # print(f"查询结果: {result}")
 
 
-    query = "2014年大连派思燃气系统股份有限公司经营业绩下降的主要原因是什么？"
+    query = "请查询在2021年度，688338股票涨停天数？   解释：（收盘价/昨日收盘价-1）》=9.8% 视作涨停"
     result = agent.single_query(query)
     print(f"查询结果: {result}")
 

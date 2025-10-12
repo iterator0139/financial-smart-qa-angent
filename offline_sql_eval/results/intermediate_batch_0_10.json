@@ -1,0 +1,224 @@
+{
+  "batch_info": {
+    "start_idx": 0,
+    "current_idx": 10,
+    "timestamp": "2025-10-11T16:56:17.025419"
+  },
+  "stats": {
+    "total": 456,
+    "sql_generation_success": 10,
+    "sql_generation_failed": 0,
+    "sql_valid": 5,
+    "sql_invalid": 5,
+    "total_time": 20.823898000000003
+  },
+  "results": [
+    {
+      "id": 0,
+      "question": "请帮我计算，在20210105，中信行业分类划分的一级行业为综合金融行业中，涨跌幅最大股票的股票代码是？涨跌幅是多少？百分数保留两位小数。股票涨跌幅定义为：（收盘价 - 前一日收盘价 / 前一日收盘价）* 100%。",
+      "original_index": 0,
+      "timestamp": "2025-10-11T16:55:56.196831",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT `股票代码`, ROUND(((`收盘价(元)` - `昨收盘(元)`) / `昨收盘(元)` * 100), 2) AS `涨跌幅` FROM `A股票日行情表` WHERE `股票代码` IN (SELECT DISTINCT `股票代码` FROM `A股公司行业划分表` WHERE `行业划分标准` = '中信行业分类' AND `一级行业名称` = '综合金融') AND `交易日` = '2021-01-05' ORDER BY `涨跌幅` DESC LIMIT 1;",
+        "error": null,
+        "time_cost": 1.328626
+      },
+      "sql_validation": {
+        "valid": true,
+        "result": [],
+        "error": null,
+        "row_count": 0,
+        "time_cost": 5.559897
+      }
+    },
+    {
+      "id": 2,
+      "question": "请帮我查询出20210415日，建筑材料一级行业涨幅超过5%（不包含）的股票数量。",
+      "original_index": 1,
+      "timestamp": "2025-10-11T16:56:03.086176",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT COUNT(*) FROM `A股票日行情表` a JOIN `A股公司行业划分表` b ON a.`股票代码` = b.`股票代码` WHERE b.`行业划分标准` = '中信行业分类' AND b.`一级行业名称` = '建筑材料' AND a.`交易日` = '20210415' AND (a.`收盘价(元)` - a.`昨收盘(元)`) / a.`昨收盘(元)` > 0.05;",
+        "error": null,
+        "time_cost": 1.192536
+      },
+      "sql_validation": {
+        "valid": true,
+        "result": [
+          {
+            "COUNT(*)": 0
+          }
+        ],
+        "error": null,
+        "row_count": 1,
+        "time_cost": 4.217917
+      }
+    },
+    {
+      "id": 3,
+      "question": "请查询在2021年度，688338股票涨停天数？   解释：（收盘价/昨日收盘价-1）》=9.8% 视作涨停",
+      "original_index": 2,
+      "timestamp": "2025-10-11T16:56:08.497417",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT COUNT(*) AS '涨停天数';",
+        "error": null,
+        "time_cost": 0.869367
+      },
+      "sql_validation": {
+        "valid": true,
+        "result": [
+          {
+            "涨停天数": 1
+          }
+        ],
+        "error": null,
+        "row_count": 1,
+        "time_cost": 0.002569
+      }
+    },
+    {
+      "id": 4,
+      "question": "20210304日，一级行业为非银金融的股票的成交量合计是多少？取整。",
+      "original_index": 3,
+      "timestamp": "2025-10-11T16:56:09.369749",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT ROUND(SUM(`成交量(股)`)) AS 总成交量;",
+        "error": null,
+        "time_cost": 1.02401
+      },
+      "sql_validation": {
+        "valid": false,
+        "result": null,
+        "error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column '成交量(股)' in 'field list'\")\n[SQL: SELECT ROUND(SUM(`成交量(股)`)) AS 总成交量;]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "row_count": 0,
+        "time_cost": 0.002683
+      }
+    },
+    {
+      "id": 7,
+      "question": "2021年三季度，有多少家基金发生了净赎回?总共赎回了多少份额?记得给我四舍五入到小数点后两位哦。",
+      "original_index": 4,
+      "timestamp": "2025-10-11T16:56:10.396897",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT COUNT(DISTINCT 基金代码) AS 基金家数, ROUND(SUM(报告期基金总赎回份额), 2) AS 总赎回份额 FROM 基金规模变动表 WHERE 定期报告所属年度 = 2021 AND 报告类型 = '季度报告' AND 截止日期 LIKE '2021-09-%';",
+        "error": null,
+        "time_cost": 0.996332
+      },
+      "sql_validation": {
+        "valid": true,
+        "result": [
+          {
+            "基金家数": 0,
+            "总赎回份额": null
+          }
+        ],
+        "error": null,
+        "row_count": 1,
+        "time_cost": 0.123677
+      }
+    },
+    {
+      "id": 8,
+      "question": "请帮我查询下，在20190605，中信行业分类里一级行业为石油石化行业的所有股票里, 成交金额(元)最多的股票的代码是什么？成交金额是多少？",
+      "original_index": 5,
+      "timestamp": "2025-10-11T16:56:11.517392",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT a.`股票代码`, a.`成交金额(元)`;",
+        "error": null,
+        "time_cost": 1.130965
+      },
+      "sql_validation": {
+        "valid": false,
+        "result": null,
+        "error": "OperationalError: (pymysql.err.OperationalError) (1109, \"Unknown table 'a' in field list\")\n[SQL: SELECT a.`股票代码`, a.`成交金额(元)`;]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "row_count": 0,
+        "time_cost": 0.013674
+      }
+    },
+    {
+      "id": 9,
+      "question": "股票002244在20191220日期中的收盘价是多少?（小数点保留3位）",
+      "original_index": 6,
+      "timestamp": "2025-10-11T16:56:12.662380",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT ROUND(`收盘价(元)`, 3) AS `收盘价(元)` FROM `A股票日行情表` WHERE `股票代码` = '002244' AND `交易日` = '20191220';",
+        "error": null,
+        "time_cost": 0.76454
+      },
+      "sql_validation": {
+        "valid": true,
+        "result": [
+          {
+            "收盘价(元)": 4.67
+          }
+        ],
+        "error": null,
+        "row_count": 1,
+        "time_cost": 0.315224
+      }
+    },
+    {
+      "id": 11,
+      "question": "请问2019年三季度有多少家基金是净申购?它们的净申购份额加起来是多少?请四舍五入保留小数点两位。",
+      "original_index": 7,
+      "timestamp": "2025-10-11T16:56:13.742614",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT COUNT(*) AS 基金数量, ROUND(SUM(`报告期基金总申购份额` - `报告期基金总赎回份额`), 2) AS 净申购份额合计;",
+        "error": null,
+        "time_cost": 1.173892
+      },
+      "sql_validation": {
+        "valid": false,
+        "result": null,
+        "error": "OperationalError: (pymysql.err.OperationalError) (1054, \"Unknown column '报告期基金总申购份额' in 'field list'\")\n[SQL: SELECT COUNT(*) AS 基金数量, ROUND(SUM(`报告期基金总申购份额` - `报告期基金总赎回份额`), 2) AS 净申购份额合计;]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "row_count": 0,
+        "time_cost": 0.003456
+      }
+    },
+    {
+      "id": 12,
+      "question": "帮我查一下湘财长弘灵活配置混合A基金在20210419的资产净值和单位净值是多少?",
+      "original_index": 8,
+      "timestamp": "2025-10-11T16:56:14.920450",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT `资产净值`, `单位净值` FROM `基金日行情表` WHERE `基金代码` = (SELECT `基金代码` FROM `基金基本信息` WHERE `基金简称` = '湘财长弘灵活配置混合A') AND `交易日`期` = '2021-04-19';",
+        "error": null,
+        "time_cost": 1.041881
+      },
+      "sql_validation": {
+        "valid": false,
+        "result": null,
+        "error": "ProgrammingError: (pymysql.err.ProgrammingError) (1064, \"You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near '期` = '2021-04-19'' at line 1\")\n[SQL: SELECT `资产净值`, `单位净值` FROM `基金日行情表` WHERE `基金代码` = (SELECT `基金代码` FROM `基金基本信息` WHERE `基金简称` = '湘财长弘灵活配置混合A') AND `交易日`期` = '2021-04-19';]\n(Background on this error at: https://sqlalche.me/e/20/f405)",
+        "row_count": 0,
+        "time_cost": 0.00194
+      }
+    },
+    {
+      "id": 14,
+      "question": "我想知道安信稳健回报6个月持有期混合A基金在20211231的年报(含半年报)中，其可转债持仓占比最大的是哪个行业？用中信一级行业来统计。",
+      "original_index": 9,
+      "timestamp": "2025-10-11T16:56:15.964573",
+      "sql_generation": {
+        "success": true,
+        "sql": "SELECT a.`一级行业名称`;",
+        "error": null,
+        "time_cost": 1.058995
+      },
+      "sql_validation": {
+        "valid": false,
+        "result": null,
+        "error": "OperationalError: (pymysql.err.OperationalError) (1109, \"Unknown table 'a' in field list\")\n[SQL: SELECT a.`一级行业名称`;]\n(Background on this error at: https://sqlalche.me/e/20/e3q8)",
+        "row_count": 0,
+        "time_cost": 0.001717
+      }
+    }
+  ]
+}

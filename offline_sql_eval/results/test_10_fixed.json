@@ -1,0 +1,20 @@
+{
+  "batch_info": {
+    "start_idx": 0,
+    "end_idx": 10,
+    "filtered_file": "/Users/hom/smart-qa-agent/offline_sql_eval/results/filtered_questions.json",
+    "timestamp": "2025-10-11T18:20:55.086333"
+  },
+  "stats": {
+    "total": 0,
+    "sql_generation_success": 0,
+    "sql_generation_failed": 0,
+    "sql_valid": 0,
+    "sql_invalid": 0,
+    "total_time": 0,
+    "avg_time_per_question": 0,
+    "sql_generation_success_rate": 0,
+    "sql_valid_rate": 0
+  },
+  "results": []
+}

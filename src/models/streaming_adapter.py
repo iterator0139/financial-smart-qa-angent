@@ -78,15 +78,21 @@ class StreamingLLMAdapter(BaseChatModel):
         self.stream_enabled = stream_enabled
         self._tools = []
         
-        if streaming_models:
-            self.streaming_models = streaming_models
-        
-        # 如果未提供API密钥，从配置中获取
-        if not self.api_key:
+        # 如果未提供API密钥或streaming_models，从配置中获取
+        if not self.api_key or streaming_models is None:
             config = ConfigManager()
-            self.api_key = config.get("api.qwen.api_key")
             if not self.api_key:
-                raise ValueError("API key is required")
+                self.api_key = config.get("api.qwen.api_key")
+                if not self.api_key:
+                    raise ValueError("API key is required")
+            
+            # 从配置文件读取streaming_models
+            if streaming_models is None:
+                self.streaming_models = config.get("api.qwen.streaming_models", STREAMING_MODELS)
+            else:
+                self.streaming_models = streaming_models
+        else:
+            self.streaming_models = streaming_models
         
         # 设置DashScope API密钥
         dashscope.api_key = self.api_key

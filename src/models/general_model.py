@@ -35,6 +35,7 @@ class GeneralModel:
         self.state = state
         self.node_name = node_name
         self.model = self.get_model_name(node_name)
+        self.streaming_models = self.state["config"].get("api.qwen.streaming_models", STREAMING_MODELS)
         self.qwen_llm = StreamingLLMAdapter(
             model=self.model,
             api_key=self.state["config"].get("api.qwen.api_key"),
@@ -76,7 +77,7 @@ class GeneralModel:
             self.log.info(f"Role: {message.type}, Content: {message.content}")
         # 启用思考模式（针对支持的模型）
         params = {}
-        if self.model in ['qwen-plus-2025-09-11', 'qwen-plus-2025-04-28', 'qwq-plus', 'qwq-32b']:
+        if self.model in self.streaming_models:
             params["enable_thinking"] = True
             params["enable_search"] = False
             params["result_format"] = "message"      # 思考模式必需

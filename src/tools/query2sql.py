@@ -16,7 +16,8 @@ def query_to_sql(query: str) -> str:
                            query2sql_model=config_manager.get("api.qwen.query2sql_model"))
 
     model = Query2SQLModel.get_instance(state, "query2sql")
-    result = model.call_llm()
+    # 传入query作为模板变量覆盖，确保每次调用都使用新的query
+    result = model.call_llm(template_variables_override={"query": query})
     log.info(f"[DEBUG] query_to_sql result: {result}")
     return parse_sql_result(result["final_output"])
 

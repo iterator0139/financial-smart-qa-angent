@@ -74,17 +74,19 @@ api:
     endpoint: "https://dashscope.aliyuncs.com/api/v1/services/aigc/text-generation/generation"
     base_url: "https://dashscope.aliyuncs.com/compatible-mode/v1"
     timeout: 30
-    model_version: "qwen-plus-2025-09-11"
-    segment_model: "qwen-plus-2025-09-11"
-    ner_model: "qwen-plus-2025-09-11"
-    intent_model: "qwen-plus-2025-09-11"
-    query2sql_model: "qwen-plus-2025-09-11"
-    general_model: "qwen-plus-2025-09-11"
+    model_version: "qwen3-30b-a3b-thinking-2507"
+    segment_model: "qwen3-30b-a3b-thinking-2507"
+    ner_model: "qwen3-30b-a3b-thinking-2507"
+    intent_model: "qwen3-30b-a3b-thinking-2507"
+    query2sql_model: "qwen3-30b-a3b-thinking-2507"
+    general_model: "qwen3-30b-a3b-thinking-2507"
     model_list:
       - qwen-turbo  # 快速模型
       - qwen-plus   # 高级模型
       - qwq-plus    # 流式高级模型
       - qwen-plus-2025-09-11
+      - qwen3-max
+      - qwen3-30b-a3b-thinking-2507
     # 是否全局启用流式输出(可在运行时动态更改) 
     stream_enabled: true
     # 流式输出的模型列表(这些模型会使用流式API)
@@ -95,6 +97,8 @@ api:
       - qwq-plus-latest
       - deepseek-r1
       - qwen-plus-2025-09-11
+      - qwen3-max
+      - qwen3-30b-a3b-thinking-2507
     retry:
       max_attempts: 3
       initial_delay: 1
